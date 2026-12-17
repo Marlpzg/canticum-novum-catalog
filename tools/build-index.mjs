@@ -49,7 +49,7 @@ for (const country of Object.keys(countries())) {
 
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist);
-for (const path of ["songs", "patterns", "LICENSES.md"]) cpSync(new URL(path, root), new URL(path, dist), { recursive: true });
+for (const path of ["songs", "patterns", "LICENSES.md", "LICENSE.md", "LICENSE-CC-BY-4.0.txt"]) cpSync(new URL(path, root), new URL(path, dist), { recursive: true });
 for (const { path, text } of calendars) {
   mkdirSync(new URL(path.replace(/[^/]+$/, ""), dist), { recursive: true });
   writeFileSync(new URL(path, dist), text);

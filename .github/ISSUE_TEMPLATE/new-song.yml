@@ -7,6 +7,7 @@ body:
       value: |
         Este formulario es público. Pega la letra solo si el canto es de dominio público, libre, tuyo o tienes permiso por escrito.
         This form is public. Paste the lyrics only if the song is public domain, openly licensed, yours, or you have written permission.
+        Lo que aportes, como los acordes, se publica bajo CC BY 4.0. / What you contribute, such as chords, is published under CC BY 4.0.
   - type: input
     id: title
     attributes:

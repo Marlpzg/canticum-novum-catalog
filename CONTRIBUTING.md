@@ -25,6 +25,8 @@ No publiques datos personales, como correos o teléfonos, en la evidencia de un 
 - Un estribillo que se repite se escribe una vez y se nombra varias veces en `arrangement`.
 - Si corriges un canto publicado, suma 1 a `version`.
 
+Lo que aportas (acordes, datos) se publica bajo la licencia CC BY 4.0 ([LICENSE.md](LICENSE.md)).
+
 Una persona revisa cada canto antes de publicarlo: la licencia, la letra y que los acordes suenen bien.
 
 ---
@@ -53,5 +55,7 @@ Don't post personal data, such as emails or phone numbers, as evidence of a perm
 - Chords are in letters (`G`, `Em`, `D/F#`). `at` is the position of the letter the chord sounds on, counting from 0.
 - A chorus that comes back is written once and named several times in `arrangement`.
 - If you correct a published song, add 1 to `version`.
+
+What you contribute (chords, data) is published under CC BY 4.0 ([LICENSE.md](LICENSE.md)).
 
 A person reviews every song before it is published: the license, the lyrics, and that the chords sound right.

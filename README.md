@@ -5,6 +5,9 @@ Cantos con letra y acordes para la Misa, para la app gratuita **Cántico Nuevo**
 
 - **Add or correct a song / Agregar o corregir un canto:** [CONTRIBUTING.md](CONTRIBUTING.md) (español, English)
 - **Why we may publish each song / Por qué podemos publicar cada canto:** [LICENSES.md](LICENSES.md)
+- **License / Licencia:** [LICENSE.md](LICENSE.md). What we add, such as chords, is CC BY 4.0. / Lo que aportamos, como los acordes, es CC BY 4.0.
+
+Every change to `main` is published on GitHub Pages, where the app downloads it.
 
 ## What is here
 
