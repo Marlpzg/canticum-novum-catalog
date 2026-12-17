@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cántico Nuevo rhythm pattern",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "instrument", "meter", "grid", "steps"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[gp]-(44|34|68)-[a-z0-9]+(-[a-z0-9]+)*-(8|16)$" },
+    "instrument": { "enum": ["guitar", "piano"] },
+    "meter": { "enum": ["4/4", "3/4", "6/8"] },
+    "grid": { "enum": [8, 16] },
+    "steps": {
+      "type": ["string", "array"],
+      "pattern": "^[DUx-]+$",
+      "items": { "enum": ["B", "C", "A1", "A2", "A3", "A4", "-"] }
+    },
+    "accents": { "type": "array", "uniqueItems": true, "items": { "type": "integer", "minimum": 0 } },
+    "swing": { "type": "number", "minimum": 0, "maximum": 0.33 }
+  }
+}

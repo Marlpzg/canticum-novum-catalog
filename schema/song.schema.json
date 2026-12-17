@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Cántico Nuevo song",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "id", "version", "title", "authors", "language", "license", "liturgy", "music", "sections", "arrangement"],
+  "properties": {
+    "schema": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z]{2}-[a-z0-9]+(-[a-z0-9]+)*$" },
+    "version": { "type": "integer", "minimum": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "authors": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "language": { "type": "string", "pattern": "^[a-z]{2}$" },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["public_domain", "open", "permission"] },
+        "holder": { "type": ["string", "null"] },
+        "evidence": { "type": ["string", "null"] }
+      }
+    },
+    "liturgy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "parts": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "entrance", "kyrie", "gloria", "psalm", "gospel_acclamation", "offertory", "sanctus",
+              "memorial_acclamation", "amen", "our_father", "peace", "agnus_dei", "communion",
+              "thanksgiving", "recessional"
+            ]
+          }
+        },
+        "seasons": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["advent", "christmas", "ordinary", "lent", "triduum", "easter"] }
+        },
+        "themes": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9_]+$" } },
+        "lectionary": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["psalm"],
+            "properties": { "psalm": { "type": "string", "minLength": 1 }, "verses": { "type": ["string", "null"] } }
+          }
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "meter"],
+      "properties": {
+        "key": { "type": "string", "pattern": "^[A-G][#b]?m?$" },
+        "meter": { "enum": ["4/4", "3/4", "6/8"] },
+        "bpm": { "type": ["integer", "null"], "minimum": 30, "maximum": 240 },
+        "defaultPattern": { "$ref": "#/$defs/patternRefs" }
+      }
+    },
+    "sections": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/section" } },
+    "arrangement": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "provenance": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["source"],
+      "properties": {
+        "source": { "type": "string" },
+        "pipeline": { "type": ["string", "null"] },
+        "confidence": { "type": "object", "additionalProperties": { "type": "number", "minimum": 0, "maximum": 1 } }
+      }
+    }
+  },
+  "$defs": {
+    "patternRefs": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": { "guitar": { "type": ["string", "null"] }, "piano": { "type": ["string", "null"] } }
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "type", "lines"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "type": { "enum": ["chorus", "verse", "bridge", "intro", "outro", "interlude"] },
+        "label": { "type": ["string", "null"] },
+        "pattern": { "$ref": "#/$defs/patternRefs" },
+        "lines": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/line" } },
+        "repeats": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["from", "to"],
+            "properties": {
+              "from": { "type": "integer", "minimum": 0 },
+              "to": { "type": "integer", "minimum": 0 },
+              "times": { "type": "integer", "minimum": 2 }
+            }
+          }
+        }
+      }
+    },
+    "line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": { "type": "string" },
+        "chords": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["at", "c"],
+            "properties": { "at": { "type": "integer", "minimum": 0 }, "c": { "type": "string", "minLength": 1 } }
+          }
+        },
+        "timeline": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["c", "beats"],
+            "properties": { "c": { "type": "string", "minLength": 1 }, "beats": { "type": "number", "exclusiveMinimum": 0 } }
+          }
+        },
+        "words": { "type": ["array", "null"], "items": { "type": "number", "minimum": 0 } }
+      }
+    }
+  }
+}

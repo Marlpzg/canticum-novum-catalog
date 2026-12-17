@@ -1,0 +1,21 @@
+{
+  "name": "canticum-novum-catalog",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "test": "node --test",
+    "build": "node tools/build-index.mjs"
+  },
+  "dependencies": {
+    "@romcal/calendar.brazil": "3.0.0-dev.148",
+    "@romcal/calendar.general-roman": "3.0.0-dev.148",
+    "@romcal/calendar.mexico": "3.0.0-dev.148",
+    "@romcal/calendar.spain": "3.0.0-dev.148",
+    "@romcal/calendar.united-states": "3.0.0-dev.148",
+    "romcal": "3.0.0-dev.148"
+  }
+}

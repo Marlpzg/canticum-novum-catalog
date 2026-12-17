@@ -1,0 +1,53 @@
+name: Nuevo canto / New song
+description: Comparte un canto sin programar / Share a song without coding
+title: "Canto: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este formulario es público. Pega la letra solo si el canto es de dominio público, libre, tuyo o tienes permiso por escrito.
+        This form is public. Paste the lyrics only if the song is public domain, openly licensed, yours, or you have written permission.
+  - type: input
+    id: title
+    attributes:
+      label: Título / Title
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: Autores de la letra, la música y la traducción / Authors of the lyrics, the music and the translation
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: ¿Por qué podemos publicarlo? / Why may we publish it?
+      options:
+        - Dominio público / Public domain
+        - Licencia libre / Open license
+        - Es mío y quiero compartirlo / It is mine and I want to share it
+        - Tengo permiso por escrito / I have written permission
+        - No estoy seguro (no pegues la letra) / I'm not sure (don't paste the lyrics)
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: ¿Dónde se puede comprobar? / Where can we check it?
+      description: Un enlace o un libro. Sin datos personales. / A link or a book. No personal data.
+  - type: textarea
+    id: sheet
+    attributes:
+      label: Letra con acordes encima / Lyrics with chords above them
+      render: text
+  - type: input
+    id: music
+    attributes:
+      label: Tono, compás y tempo, si los sabes / Key, meter and tempo, if you know them
+      placeholder: "G, 4/4, 90"
+  - type: input
+    id: moment
+    attributes:
+      label: ¿En qué momento de la Misa y en qué tiempo se canta? / When in the Mass, and in which season?
+      placeholder: Entrada, Adviento

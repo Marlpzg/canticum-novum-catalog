@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "es-noche-de-paz",
+  "version": 1,
+  "title": "Noche de paz",
+  "authors": ["Joseph Mohr", "Franz Xaver Gruber", "Federico Fliedner"],
+  "language": "es",
+  "license": {
+    "status": "public_domain"
+  },
+  "liturgy": {
+    "parts": ["offertory", "communion", "recessional"],
+    "seasons": ["christmas"],
+    "themes": ["nativity"]
+  },
+  "music": {
+    "key": "G",
+    "meter": "3/4",
+    "bpm": 84
+  },
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "lines": [
+        {
+          "text": "Noche de paz, noche de amor,",
+          "chords": [
+            { "at": 0, "c": "G" }
+          ]
+        },
+        {
+          "text": "todo duerme en derredor.",
+          "chords": [
+            { "at": 0, "c": "D" },
+            { "at": 15, "c": "G" }
+          ]
+        },
+        {
+          "text": "Entre los astros que esparcen su luz,",
+          "chords": [
+            { "at": 0, "c": "C" },
+            { "at": 23, "c": "G" }
+          ]
+        },
+        {
+          "text": "bella anunciando al niñito Jesús,",
+          "chords": [
+            { "at": 0, "c": "C" },
+            { "at": 22, "c": "G" }
+          ]
+        },
+        {
+          "text": "brilla la estrella de paz,",
+          "chords": [
+            { "at": 0, "c": "D" },
+            { "at": 22, "c": "G" }
+          ]
+        },
+        {
+          "text": "brilla la estrella de paz.",
+          "chords": [
+            { "at": 12, "c": "D" },
+            { "at": 22, "c": "G" }
+          ]
+        }
+      ]
+    }
+  ],
+  "arrangement": ["v1"],
+  "provenance": {
+    "source": "editor"
+  }
+}

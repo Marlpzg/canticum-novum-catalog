@@ -1,0 +1,57 @@
+# Cómo aportar un canto
+
+*(English below)*
+
+¡Gracias por compartir! Hay dos maneras:
+
+1. **Sin programar:** abre un *issue* con el formulario **"Nuevo canto"** y pega la letra con los acordes encima. Nosotros preparamos el archivo.
+2. **Con un *pull request*:** agrega `songs/{id}.json` y su entrada en `LICENSES.md`, y ejecuta `npm run check`.
+
+## Qué cantos podemos publicar
+
+| `license.status` | Cuándo |
+|---|---|
+| `public_domain` | Los autores de la letra, la música **y la traducción** murieron hace mucho (como regla, más de 100 años) o son anónimos y antiguos |
+| `open` | El autor lo publicó con una licencia libre, o tú lo compusiste y quieres compartirlo así |
+| `permission` | El dueño de los derechos dio permiso por escrito |
+
+Que un canto se cante en todas las parroquias, o esté en un cancionero, **no** significa que sea libre. Si no estás seguro, pregunta en un *issue* con el título y los autores, **sin pegar la letra**.
+
+No publiques datos personales, como correos o teléfonos, en la evidencia de un permiso.
+
+## Reglas del archivo
+
+- Los acordes van en letras (`G`, `Em`, `D/F#`). `at` es la posición de la letra sobre la que suena el acorde, contando desde 0.
+- Un estribillo que se repite se escribe una vez y se nombra varias veces en `arrangement`.
+- Si corriges un canto publicado, suma 1 a `version`.
+
+Una persona revisa cada canto antes de publicarlo: la licencia, la letra y que los acordes suenen bien.
+
+---
+
+# How to contribute a song
+
+Thank you for sharing! There are two ways:
+
+1. **No coding:** open an issue with the **"Nuevo canto / New song"** form and paste the lyrics with the chords above them. We prepare the file.
+2. **With a pull request:** add `songs/{id}.json` and its entry in `LICENSES.md`, then run `npm run check`.
+
+## Which songs we can publish
+
+| `license.status` | When |
+|---|---|
+| `public_domain` | The authors of the lyrics, the music **and the translation** died long ago (as a rule, over 100 years), or are anonymous and old |
+| `open` | The author published it under an open license, or you wrote it and want to share it that way |
+| `permission` | The rights holder gave written permission |
+
+A song sung in every parish, or printed in a songbook, is **not** necessarily free. If you aren't sure, ask in an issue with the title and the authors, **without pasting the lyrics**.
+
+Don't post personal data, such as emails or phone numbers, as evidence of a permission.
+
+## Rules for the file
+
+- Chords are in letters (`G`, `Em`, `D/F#`). `at` is the position of the letter the chord sounds on, counting from 0.
+- A chorus that comes back is written once and named several times in `arrangement`.
+- If you correct a published song, add 1 to `version`.
+
+A person reviews every song before it is published: the license, the lyrics, and that the chords sound right.
