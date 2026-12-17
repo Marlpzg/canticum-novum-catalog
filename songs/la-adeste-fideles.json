@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "la-adeste-fideles",
+  "version": 1,
+  "title": "Adeste fideles",
+  "authors": ["John Francis Wade"],
+  "language": "la",
+  "license": {
+    "status": "public_domain"
+  },
+  "liturgy": {
+    "parts": ["entrance", "offertory", "recessional"],
+    "seasons": ["christmas"],
+    "themes": ["nativity"]
+  },
+  "music": {
+    "key": "G",
+    "meter": "4/4",
+    "bpm": 92,
+    "defaultPattern": {
+      "guitar": "g-44-folk-8",
+      "piano": "p-44-pulse-8"
+    }
+  },
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "lines": [
+        {
+          "text": "Adeste fideles, læti triumphantes,",
+          "chords": [
+            { "at": 0, "c": "G" },
+            { "at": 9, "c": "D" },
+            { "at": 16, "c": "G" },
+            { "at": 21, "c": "C" },
+            { "at": 24, "c": "G" },
+            { "at": 26, "c": "D" }
+          ]
+        },
+        {
+          "text": "venite, venite in Bethlehem.",
+          "chords": [
+            { "at": 2, "c": "Em" },
+            { "at": 10, "c": "A" },
+            { "at": 12, "c": "D" },
+            { "at": 18, "c": "A" },
+            { "at": 24, "c": "D" }
+          ]
+        },
+        {
+          "text": "Natum videte Regem angelorum.",
+          "chords": [
+            { "at": 0, "c": "G" },
+            { "at": 23, "c": "D" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "lines": [
+        {
+          "text": "Venite adoremus,",
+          "chords": [
+            { "at": 2, "c": "G" }
+          ]
+        },
+        {
+          "text": "venite adoremus,",
+          "chords": []
+        },
+        {
+          "text": "venite adoremus Dominum.",
+          "chords": [
+            { "at": 10, "c": "D" },
+            { "at": 16, "c": "C" },
+            { "at": 18, "c": "G" },
+            { "at": 20, "c": "D" },
+            { "at": 22, "c": "G" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "label": "2",
+      "lines": [
+        {
+          "text": "Deum de Deo, lumen de lumine,",
+          "chords": [
+            { "at": 0, "c": "G" },
+            { "at": 8, "c": "D" },
+            { "at": 13, "c": "G" },
+            { "at": 19, "c": "C" },
+            { "at": 22, "c": "G" },
+            { "at": 24, "c": "D" }
+          ]
+        },
+        {
+          "text": "gestant puellæ viscera.",
+          "chords": [
+            { "at": 0, "c": "Em" },
+            { "at": 10, "c": "A" },
+            { "at": 12, "c": "D" },
+            { "at": 15, "c": "A" },
+            { "at": 20, "c": "D" }
+          ]
+        },
+        {
+          "text": "Deum verum, genitum non factum.",
+          "chords": [
+            { "at": 0, "c": "G" },
+            { "at": 24, "c": "D" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "label": "3",
+      "lines": [
+        {
+          "text": "Cantet nunc io, chorus angelorum;",
+          "chords": [
+            { "at": 0, "c": "G" },
+            { "at": 12, "c": "D" },
+            { "at": 16, "c": "G" },
+            { "at": 23, "c": "C" },
+            { "at": 25, "c": "G" },
+            { "at": 27, "c": "D" }
+          ]
+        },
+        {
+          "text": "cantet nunc aula cælestium:",
+          "chords": [
+            { "at": 0, "c": "Em" },
+            { "at": 12, "c": "A" },
+            { "at": 14, "c": "D" },
+            { "at": 19, "c": "A" },
+            { "at": 24, "c": "D" }
+          ]
+        },
+        {
+          "text": "Gloria, gloria in excelsis Deo.",
+          "chords": [
+            { "at": 0, "c": "G" },
+            { "at": 27, "c": "D" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "label": "4",
+      "lines": [
+        {
+          "text": "Ergo qui natus die hodierna,",
+          "chords": [
+            { "at": 0, "c": "G" },
+            { "at": 9, "c": "D" },
+            { "at": 15, "c": "G" },
+            { "at": 19, "c": "C" },
+            { "at": 21, "c": "G" },
+            { "at": 23, "c": "D" }
+          ]
+        },
+        {
+          "text": "Jesu, tibi sit gloria;",
+          "chords": [
+            { "at": 0, "c": "Em" },
+            { "at": 6, "c": "A" },
+            { "at": 8, "c": "D" },
+            { "at": 15, "c": "A" },
+            { "at": 20, "c": "D" }
+          ]
+        },
+        {
+          "text": "Patris æterni Verbum caro factum.",
+          "chords": [
+            { "at": 0, "c": "G" },
+            { "at": 26, "c": "D" }
+          ]
+        }
+      ]
+    }
+  ],
+  "arrangement": ["v1", "chorus", "v2", "chorus", "v3", "chorus", "v4", "chorus"],
+  "provenance": {
+    "source": "editor"
+  }
+}
