@@ -36,16 +36,19 @@ export function checkSong(song, { fileName, patterns, licensed }) {
   const errors = validate(song, songSchema);
   const warnings = [];
   if (errors.length) return { errors, warnings };
+  const { header } = song;
+  // In 6/8 people count two beats.
+  const beatsPerBar = header.measure === "6/8" ? 2 : Number(header.measure.split("/")[0]);
 
   if (`${song.id}.json` !== fileName) errors.push(`id: the file must be named ${song.id}.json`);
-  const expected = `${song.language}-${slug(song.title)}`;
-  const withAuthor = song.authors.map((author) => `${expected}-${slug(author)}`);
+  const expected = `${header.language}-${slug(header.title)}`;
+  const withAuthor = header.authors.map((author) => `${expected}-${slug(author)}`);
   if (song.id !== expected && !withAuthor.includes(song.id)) {
     errors.push(`id: should be "${expected}", or that and an author when another song has the same title`);
   }
   if (!licensed.has(song.id)) errors.push(`license: LICENSES.md needs an entry "## ${song.id}" with the evidence`);
-  if (song.license.status === "permission" && !song.license.evidence) errors.push('license: "permission" needs "evidence"');
-  if (song.license.status !== "public_domain" && !song.license.holder) errors.push('license: "holder" is missing');
+  if (header.license.status === "permission" && !header.license.evidence) errors.push('license: "permission" needs "evidence"');
+  if (header.license.status !== "public_domain" && !header.license.holder) errors.push('license: "holder" is missing');
 
   const checkPatterns = (refs, where) => {
     for (const [instrument, id] of Object.entries(refs ?? {})) {
@@ -53,7 +56,7 @@ export function checkSong(song, { fileName, patterns, licensed }) {
       const pattern = patterns.get(id);
       if (!pattern) errors.push(`${where}: there is no pattern "${id}"`);
       else if (pattern.instrument !== instrument) errors.push(`${where}: "${id}" is a pattern for ${pattern.instrument}`);
-      else if (pattern.meter !== song.music.meter) errors.push(`${where}: "${id}" is in ${pattern.meter}, the song in ${song.music.meter}`);
+      else if (pattern.meter !== header.measure) errors.push(`${where}: "${id}" is in ${pattern.meter}, the song in ${header.measure}`);
     }
   };
   const checkChord = (chord, where) => {
@@ -62,39 +65,44 @@ export function checkSong(song, { fileName, patterns, licensed }) {
     else if (!CHORD_TYPES.has(match[1])) warnings.push(`${where}: "${chord}" has a chord type the app has no diagram for`);
   };
 
-  checkPatterns(song.music.defaultPattern, "music.defaultPattern");
+  checkPatterns(header.rhythm, "header.rhythm");
   const ids = song.sections.map((s) => s.id);
   if (new Set(ids).size < ids.length) errors.push("sections: two sections have the same id");
   for (const id of song.arrangement) if (!ids.includes(id)) errors.push(`arrangement: there is no section "${id}"`);
   for (const id of ids) if (!song.arrangement.includes(id)) errors.push(`arrangement: section "${id}" is never played`);
 
   for (const section of song.sections) {
-    checkPatterns(section.pattern, section.id);
+    checkPatterns(section.rhythm, section.id);
+    const { text, bars } = section;
+    const lines = text.split("\n");
     let free = 0;
     for (const { from, to } of section.repeats ?? []) {
-      if (from > to || to >= section.lines.length) errors.push(`${section.id}: the repeat ${from}-${to} doesn't fit its lines`);
+      if (from > to || to >= lines.length) errors.push(`${section.id}: the repeat ${from}-${to} doesn't fit its lines`);
       if (from < free) errors.push(`${section.id}: repeats must be in order and not overlap`);
       free = to + 1;
     }
-    section.lines.forEach((line, i) => {
-      const where = `${section.id}, line ${i + 1}`;
-      if (line.text !== line.text.normalize("NFC")) errors.push(`${where}: the text must be in Unicode NFC`);
-      if (line.text !== line.text.trim()) errors.push(`${where}: the text has spaces at its ends`);
-      if (!line.text && !line.chords?.length) errors.push(`${where}: the line is empty`);
+    if (text !== text.normalize("NFC")) errors.push(`${section.id}: the text must be in Unicode NFC`);
+    lines.forEach((line, i) => {
+      if (line !== line.trim()) errors.push(`${section.id}, line ${i + 1}: the text has spaces at its ends`);
+    });
+    const end = [...text].length;
+    bars.forEach((bar, i) => {
+      const where = `${section.id}, bar ${i + 1}`;
+      const next = bars[i + 1]?.at ?? end;
+      if (bar.at > end) errors.push(`${where}: is past the end of the text`);
+      if (bar.at > next) errors.push(`${where}: bars must be in order`);
       let last = 0;
-      for (const { at, c } of line.chords ?? []) {
+      for (const { at, c } of bar.chords) {
         checkChord(c, where);
-        // Without lyrics, chords only need to be in order.
-        if (line.text && at > [...line.text].length) errors.push(`${where}: "${c}" is past the end of the text`);
         if (at < last) errors.push(`${where}: chords must be in order`);
+        if (at > end) errors.push(`${where}: "${c}" is past the end of the text`);
         last = at;
       }
-      for (const { c } of line.timeline ?? []) checkChord(c, where);
-      if (line.words) {
-        const count = line.text.split(/\s+/).filter(Boolean).length;
-        if (line.words.length !== count) errors.push(`${where}: "words" has ${line.words.length} numbers for ${count} words`);
-        if (line.words.some((beat, w) => beat < line.words[w - 1])) errors.push(`${where}: "words" must not go back`);
-      }
+      const { beats } = bar;
+      if (!beats) return;
+      if (beats.length !== bar.chords.length) errors.push(`${where}: "beats" has ${beats.length} numbers for ${bar.chords.length} chords`);
+      if (beats.some((beat, b) => beat <= beats[b - 1])) errors.push(`${where}: "beats" must go up`);
+      if (beats.some((beat) => beat >= beatsPerBar + 1)) errors.push(`${where}: "beats" go from 1 to ${beatsPerBar}`);
     });
   }
   return { errors, warnings };

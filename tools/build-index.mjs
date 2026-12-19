@@ -17,8 +17,8 @@ function entries(folder, describe) {
 }
 
 function firstLine(song) {
-  const lines = song.arrangement.flatMap((id) => song.sections.find((s) => s.id === id).lines);
-  return lines.find((l) => l.text)?.text ?? "";
+  const lines = song.arrangement.flatMap((id) => song.sections.find((s) => s.id === id).text.split("\n"));
+  return lines.find((line) => line) ?? "";
 }
 
 const index = {
@@ -27,11 +27,11 @@ const index = {
     id: song.id,
     version: song.version,
     sha256,
-    title: song.title,
+    title: song.header.title,
     firstLine: firstLine(song),
-    language: song.language,
-    parts: song.liturgy.parts ?? [],
-    seasons: song.liturgy.seasons ?? [],
+    language: song.header.language,
+    parts: song.header.liturgy.parts ?? [],
+    seasons: song.header.liturgy.seasons ?? [],
   })),
   patterns: entries("patterns", ({ id }, sha256) => ({ id, sha256 })),
   calendars: [],
