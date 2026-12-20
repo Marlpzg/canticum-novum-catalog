@@ -66,6 +66,13 @@ for (const [name, [change, message]] of Object.entries(bad)) {
   test(`rejects ${name}`, () => assert.match(errorsFor(change).join("\n"), message));
 }
 
+test("a section can have its own measure", () => {
+  const inThree = (s) => Object.assign(part(s), { measure: "3/4", rhythm: { piano: "p-34-x-8" } });
+  assert.deepEqual(errorsFor((s) => { inThree(s); bar(s).beats = [1, 3]; }), []);
+  assert.match(errorsFor(inThree).join(), /from 1 to 3/);
+  assert.match(errorsFor((s) => { inThree(s); part(s).rhythm = { guitar: "g-44-folk-8" }; }).join(), /in 4\/4, the section in 3\/4/);
+  assert.match(errorsFor((s) => (part(s).measure = "5/4")).join(), /measure/);
+});
 test("an id may end with an author", () => {
   const ok = (s) => Object.assign(s, { id: "la-ubi-caritas-maurice-durufle", header: { ...s.header, authors: ["Maurice Duruflé"] } });
   assert.deepEqual(errorsFor(ok, { fileName: "la-ubi-caritas-maurice-durufle.json", licensed: new Set(["la-ubi-caritas-maurice-durufle"]) }), []);

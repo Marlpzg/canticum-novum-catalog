@@ -23,7 +23,7 @@ No publiques datos personales, como correos o teléfonos, en la evidencia de un 
 
 - Los acordes van en letras (`G`, `Em`, `D/F#`). `at` es la posición de la letra sobre la que suena el acorde, contando desde 0 en el texto de toda la sección (el salto de línea cuenta como una letra).
 - Los datos del canto van en `header`: título, autores, tono, medida (`measure`) y velocidad (`tempo`).
-- La música va en `bars`, uno por compás. `at` dice en qué letra empieza, y sus acordes se reparten el compás. Si no es por igual, `beats` dice en qué tiempo entra cada uno: `[1, 4]`. Un compás sin acordes sigue con el último.
+- La música va en `bars`, uno por compás. `at` dice en qué letra empieza, y sus acordes se reparten el compás. Si no es por igual, `beats` dice en qué tiempo entra cada uno: `[1, 4]`. Un compás sin acordes sigue con el último. Si una sección va en otra medida que el canto, lleva su propio `measure`.
 - Un estribillo que se repite se escribe una vez y se nombra varias veces en `arrangement`.
 - Si corriges un canto publicado, suma 1 a `version`.
 
@@ -56,7 +56,7 @@ Don't post personal data, such as emails or phone numbers, as evidence of a perm
 
 - Chords are in letters (`G`, `Em`, `D/F#`). `at` is the position of the letter the chord sounds on, counting from 0 in the whole section's text (a line break counts as one letter).
 - The song's details go in `header`: title, authors, key, `measure` and `tempo`.
-- The music goes in `bars`, one for each measure. `at` says on which letter it starts, and its chords share it. When they don't share it evenly, `beats` says on which beat each one comes in: `[1, 4]`. A bar without chords goes on with the last one.
+- The music goes in `bars`, one for each measure. `at` says on which letter it starts, and its chords share it. When they don't share it evenly, `beats` says on which beat each one comes in: `[1, 4]`. A bar without chords goes on with the last one. A section in another measure than the song has its own `measure`.
 - A chorus that comes back is written once and named several times in `arrangement`.
 - If you correct a published song, add 1 to `version`.
 

@@ -93,6 +93,7 @@
         "type": { "enum": ["chorus", "verse", "bridge", "intro", "outro", "interlude"] },
         "label": { "type": ["string", "null"] },
         "rhythm": { "$ref": "#/$defs/patternRefs" },
+        "measure": { "enum": ["4/4", "3/4", "6/8"] },
         "text": { "type": "string" },
         "bars": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/bar" } },
         "repeats": {

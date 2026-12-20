@@ -31,14 +31,15 @@ export function licensedIds(markdown) {
   return ids;
 }
 
+/** In 6/8 people count two beats. */
+const beatsIn = (measure) => (measure === "6/8" ? 2 : Number(measure.split("/")[0]));
+
 /** `patterns` maps a pattern id to its content; `licensed` comes from [licensedIds]. */
 export function checkSong(song, { fileName, patterns, licensed }) {
   const errors = validate(song, songSchema);
   const warnings = [];
   if (errors.length) return { errors, warnings };
   const { header } = song;
-  // In 6/8 people count two beats.
-  const beatsPerBar = header.measure === "6/8" ? 2 : Number(header.measure.split("/")[0]);
 
   if (`${song.id}.json` !== fileName) errors.push(`id: the file must be named ${song.id}.json`);
   const expected = `${header.language}-${slug(header.title)}`;
@@ -50,13 +51,13 @@ export function checkSong(song, { fileName, patterns, licensed }) {
   if (header.license.status === "permission" && !header.license.evidence) errors.push('license: "permission" needs "evidence"');
   if (header.license.status !== "public_domain" && !header.license.holder) errors.push('license: "holder" is missing');
 
-  const checkPatterns = (refs, where) => {
+  const checkPatterns = (refs, where, what, measure) => {
     for (const [instrument, id] of Object.entries(refs ?? {})) {
       if (id === null) continue;
       const pattern = patterns.get(id);
       if (!pattern) errors.push(`${where}: there is no pattern "${id}"`);
       else if (pattern.instrument !== instrument) errors.push(`${where}: "${id}" is a pattern for ${pattern.instrument}`);
-      else if (pattern.meter !== header.measure) errors.push(`${where}: "${id}" is in ${pattern.meter}, the song in ${header.measure}`);
+      else if (pattern.meter !== measure) errors.push(`${where}: "${id}" is in ${pattern.meter}, the ${what} in ${measure}`);
     }
   };
   const checkChord = (chord, where) => {
@@ -65,14 +66,16 @@ export function checkSong(song, { fileName, patterns, licensed }) {
     else if (!CHORD_TYPES.has(match[1])) warnings.push(`${where}: "${chord}" has a chord type the app has no diagram for`);
   };
 
-  checkPatterns(header.rhythm, "header.rhythm");
+  checkPatterns(header.rhythm, "header.rhythm", "song", header.measure);
   const ids = song.sections.map((s) => s.id);
   if (new Set(ids).size < ids.length) errors.push("sections: two sections have the same id");
   for (const id of song.arrangement) if (!ids.includes(id)) errors.push(`arrangement: there is no section "${id}"`);
   for (const id of ids) if (!song.arrangement.includes(id)) errors.push(`arrangement: section "${id}" is never played`);
 
   for (const section of song.sections) {
-    checkPatterns(section.rhythm, section.id);
+    const measure = section.measure ?? header.measure;
+    const beatsPerBar = beatsIn(measure);
+    checkPatterns(section.rhythm, section.id, "section", measure);
     const { text, bars } = section;
     const lines = text.split("\n");
     let free = 0;
