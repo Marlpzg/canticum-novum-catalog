@@ -1,0 +1,116 @@
+{
+  "schema": 2,
+  "id": "es-cantemos-al-amor-de-los-amores",
+  "version": 1,
+  "header": {
+    "title": "Cantemos al Amor de los amores",
+    "authors": [
+      "Restituto del Valle Ruiz",
+      "Ignacio Busca de Sagastizábal"
+    ],
+    "language": "es",
+    "key": "G",
+    "measure": "4/4",
+    "tempo": 84,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "communion",
+        "thanksgiving"
+      ],
+      "seasons": [],
+      "themes": [
+        "eucharist"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Cantemos al Amor de los amores,\ncantemos al Señor.\n¡Dios está aquí! Venid, adoradores,\nadoremos a Cristo Redentor.",
+      "bars": [
+        {
+          "at": 3,
+          "chords": [{ "at": 3, "c": "G" }, { "at": 24, "c": "D7" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 25,
+          "chords": [{ "at": 25, "c": "Em" }, { "at": 35, "c": "C" }]
+        },
+        {
+          "at": 46,
+          "chords": [{ "at": 46, "c": "G" }]
+        },
+        {
+          "at": 63,
+          "chords": [{ "at": 63, "c": "C" }, { "at": 70, "c": "Am" }]
+        },
+        {
+          "at": 80,
+          "chords": [{ "at": 80, "c": "D7" }, { "at": 90, "c": "Em" }]
+        },
+        {
+          "at": 98,
+          "chords": [{ "at": 98, "c": "Am" }, { "at": 105, "c": "D7" }]
+        },
+        {
+          "at": 110,
+          "chords": [{ "at": 110, "c": "G" }]
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Gloria a Cristo Jesús, cielos y tierra,\nbendecid al Señor.\nHonor y gloria a Ti, Rey de la gloria;\namor por siempre a Ti, Dios del amor.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }, { "at": 9, "c": "Em" }]
+        },
+        {
+          "at": 18,
+          "chords": [{ "at": 18, "c": "Am" }, { "at": 23, "c": "D7" }]
+        },
+        {
+          "at": 32,
+          "chords": [{ "at": 32, "c": "G" }]
+        },
+        {
+          "at": 54,
+          "chords": [{ "at": 54, "c": "D7" }]
+        },
+        {
+          "at": 67,
+          "chords": [{ "at": 67, "c": "D7" }, { "at": 76, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 90,
+          "chords": [{ "at": 90, "c": "C" }]
+        },
+        {
+          "at": 107,
+          "chords": [{ "at": 107, "c": "G" }, { "at": 121, "c": "D7" }]
+        },
+        {
+          "at": 131,
+          "chords": [{ "at": 131, "c": "G" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}

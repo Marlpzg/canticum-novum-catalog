@@ -1,0 +1,377 @@
+{
+  "schema": 2,
+  "id": "es-vuestro-cuerpo-sacrosanto",
+  "version": 1,
+  "header": {
+    "title": "Vuestro cuerpo sacrosanto",
+    "authors": [],
+    "language": "es",
+    "key": "D",
+    "measure": "3/4",
+    "tempo": 72,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "communion",
+        "thanksgiving"
+      ],
+      "seasons": [],
+      "themes": [
+        "eucharist"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Vuestro cuerpo sacrosanto\nes de débiles sustento,\nes de fuertes alimento,\nes el bien del pecador.",
+      "bars": [
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 20,
+          "chords": [{ "at": 20, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 32,
+          "chords": [{ "at": 32, "c": "D" }, { "at": 40, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 43,
+          "chords": [{ "at": 43, "c": "A" }, { "at": 50, "c": "D" }],
+          "beats": [1, 2]
+        },
+        {
+          "at": 56,
+          "chords": [{ "at": 56, "c": "Bm" }, { "at": 64, "c": "Em" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 67,
+          "chords": [{ "at": 67, "c": "G" }, { "at": 74, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 80,
+          "chords": [{ "at": 80, "c": "D" }, { "at": 89, "c": "A7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 93,
+          "chords": [{ "at": 93, "c": "D" }],
+          "beats": [1]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "label": "2",
+      "text": "Vuestro cuerpo sacrosanto\nsea mi dulce compañero,\nque al descanso verdadero\nme conduzca sin temor.",
+      "bars": [
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 20,
+          "chords": [{ "at": 20, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 33,
+          "chords": [{ "at": 33, "c": "D" }, { "at": 39, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 44,
+          "chords": [{ "at": 44, "c": "A" }, { "at": 50, "c": "D" }],
+          "beats": [1, 2]
+        },
+        {
+          "at": 60,
+          "chords": [{ "at": 60, "c": "Bm" }, { "at": 66, "c": "Em" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 71,
+          "chords": [{ "at": 71, "c": "G" }, { "at": 76, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 82,
+          "chords": [{ "at": 82, "c": "D" }, { "at": 88, "c": "A7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 94,
+          "chords": [{ "at": 94, "c": "D" }],
+          "beats": [1]
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "label": "3",
+      "text": "Vuestro cuerpo sacrosanto\nes la vida de mi alma,\nla salud, la dulce calma\nque mitiga mi dolor.",
+      "bars": [
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 20,
+          "chords": [{ "at": 20, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 32,
+          "chords": [{ "at": 32, "c": "D" }, { "at": 37, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 43,
+          "chords": [{ "at": 43, "c": "A" }, { "at": 49, "c": "D" }],
+          "beats": [1, 2]
+        },
+        {
+          "at": 54,
+          "chords": [{ "at": 54, "c": "Bm" }, { "at": 62, "c": "Em" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 68,
+          "chords": [{ "at": 68, "c": "G" }, { "at": 74, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 80,
+          "chords": [{ "at": 80, "c": "D" }, { "at": 85, "c": "A7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 90,
+          "chords": [{ "at": 90, "c": "D" }],
+          "beats": [1]
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "label": "4",
+      "text": "Vuestro cuerpo sacrosanto\nda más fragancia y consuelo\nque los nardos del Carmelo\ny los lirios del Tabor.",
+      "bars": [
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 20,
+          "chords": [{ "at": 20, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 33,
+          "chords": [{ "at": 33, "c": "D" }, { "at": 45, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 48,
+          "chords": [{ "at": 48, "c": "A" }, { "at": 54, "c": "D" }],
+          "beats": [1, 2]
+        },
+        {
+          "at": 62,
+          "chords": [{ "at": 62, "c": "Bm" }, { "at": 69, "c": "Em" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 76,
+          "chords": [{ "at": 76, "c": "G" }, { "at": 81, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 87,
+          "chords": [{ "at": 87, "c": "D" }, { "at": 94, "c": "A7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 100,
+          "chords": [{ "at": 100, "c": "D" }],
+          "beats": [1]
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "type": "verse",
+      "label": "5",
+      "text": "Vuestro cuerpo sacrosanto\nes suavísima morada\ndonde el alma aprisionada\ngoza libre a su amador.",
+      "bars": [
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 20,
+          "chords": [{ "at": 20, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 31,
+          "chords": [{ "at": 31, "c": "D" }, { "at": 39, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 41,
+          "chords": [{ "at": 41, "c": "A" }, { "at": 46, "c": "D" }],
+          "beats": [1, 2]
+        },
+        {
+          "at": 55,
+          "chords": [{ "at": 55, "c": "Bm" }, { "at": 61, "c": "Em" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 67,
+          "chords": [{ "at": 67, "c": "G" }, { "at": 72, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 77,
+          "chords": [{ "at": 77, "c": "D" }, { "at": 85, "c": "A7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 91,
+          "chords": [{ "at": 91, "c": "D" }],
+          "beats": [1]
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "type": "verse",
+      "label": "6",
+      "text": "Vuestro cuerpo sacrosanto\nllagas tiene, o cinco nidos,\ncinco albergues de escogidos\nque son pábulos de ardor.",
+      "bars": [
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 20,
+          "chords": [{ "at": 20, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 33,
+          "chords": [{ "at": 33, "c": "D" }, { "at": 42, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 48,
+          "chords": [{ "at": 48, "c": "A" }, { "at": 55, "c": "D" }],
+          "beats": [1, 2]
+        },
+        {
+          "at": 63,
+          "chords": [{ "at": 63, "c": "Bm" }, { "at": 71, "c": "Em" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 78,
+          "chords": [{ "at": 78, "c": "G" }, { "at": 84, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 92,
+          "chords": [{ "at": 92, "c": "D" }, { "at": 100, "c": "A7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 105,
+          "chords": [{ "at": 105, "c": "D" }],
+          "beats": [1]
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "type": "verse",
+      "label": "7",
+      "text": "Vuestro cuerpo sacrosanto\n¡oh Jesús del alma mía!\nsea manjar en mi agonía\ncon que expire en vuestro amor.",
+      "bars": [
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 20,
+          "chords": [{ "at": 20, "c": "D" }],
+          "beats": [1]
+        },
+        {
+          "at": 32,
+          "chords": [{ "at": 32, "c": "D" }, { "at": 40, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 45,
+          "chords": [{ "at": 45, "c": "A" }, { "at": 50, "c": "D" }],
+          "beats": [1, 2]
+        },
+        {
+          "at": 57,
+          "chords": [{ "at": 57, "c": "Bm" }, { "at": 64, "c": "Em" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 70,
+          "chords": [{ "at": 70, "c": "G" }, { "at": 74, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 84,
+          "chords": [{ "at": 84, "c": "D" }, { "at": 92, "c": "A7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 101,
+          "chords": [{ "at": 101, "c": "D" }],
+          "beats": [1]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6",
+    "v7"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}

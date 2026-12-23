@@ -11,11 +11,13 @@
 
 | `license.status` | Cuándo |
 |---|---|
-| `public_domain` | Los autores de la letra, la música **y la traducción** murieron hace mucho (como regla, más de 100 años) o son anónimos y antiguos |
+| `public_domain` | Los autores de la letra, la música **y la traducción** murieron hace más de 70 años, o son anónimos y el canto se publicó hace más de 70 años. Es el plazo de El Salvador (Ley de Propiedad Intelectual, art. 90) |
 | `open` | El autor lo publicó con una licencia libre, o tú lo compusiste y quieres compartirlo así |
 | `permission` | El dueño de los derechos dio permiso por escrito |
 
 Que un canto se cante en todas las parroquias, o esté en un cancionero, **no** significa que sea libre. Si no estás seguro, pregunta en un *issue* con el título y los autores, **sin pegar la letra**.
+
+El catálogo sigue la ley de El Salvador. En otros países el plazo puede ser mayor.
 
 No publiques datos personales, como correos o teléfonos, en la evidencia de un permiso.
 
@@ -44,11 +46,13 @@ Thank you for sharing! There are two ways:
 
 | `license.status` | When |
 |---|---|
-| `public_domain` | The authors of the lyrics, the music **and the translation** died long ago (as a rule, over 100 years), or are anonymous and old |
+| `public_domain` | The authors of the lyrics, the music **and the translation** died over 70 years ago, or are anonymous and the song was published over 70 years ago. This is El Salvador's term (Intellectual Property Law, art. 90) |
 | `open` | The author published it under an open license, or you wrote it and want to share it that way |
 | `permission` | The rights holder gave written permission |
 
 A song sung in every parish, or printed in a songbook, is **not** necessarily free. If you aren't sure, ask in an issue with the title and the authors, **without pasting the lyrics**.
+
+The catalog follows the law of El Salvador. Other countries may have a longer term.
 
 Don't post personal data, such as emails or phone numbers, as evidence of a permission.
 

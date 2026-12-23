@@ -1,0 +1,101 @@
+{
+  "schema": 2,
+  "id": "es-campana-sobre-campana",
+  "version": 1,
+  "header": {
+    "title": "Campana sobre campana",
+    "authors": [],
+    "language": "es",
+    "key": "D",
+    "measure": "4/4",
+    "tempo": 100,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "offertory",
+        "communion",
+        "recessional"
+      ],
+      "seasons": [
+        "christmas"
+      ],
+      "themes": [
+        "nativity"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Campana sobre campana,\ny sobre campana una,\nasómate a la ventana,\nverás al Niño en la cuna.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "D" }]
+        },
+        {
+          "at": 17,
+          "chords": [{ "at": 17, "c": "A7" }]
+        },
+        {
+          "at": 23,
+          "chords": []
+        },
+        {
+          "at": 39,
+          "chords": [{ "at": 39, "c": "D" }]
+        },
+        {
+          "at": 44,
+          "chords": []
+        },
+        {
+          "at": 60,
+          "chords": [{ "at": 60, "c": "A7" }]
+        },
+        {
+          "at": 66,
+          "chords": []
+        },
+        {
+          "at": 86,
+          "chords": [{ "at": 86, "c": "D" }]
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Belén, campanas de Belén,\nque los ángeles tocan:\n¿qué nuevas me traéis?",
+      "bars": [
+        {
+          "at": 10,
+          "chords": [{ "at": 10, "c": "G" }, { "at": 21, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 34,
+          "chords": [{ "at": 34, "c": "G" }, { "at": 42, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 54,
+          "chords": [{ "at": 54, "c": "A7" }, { "at": 67, "c": "D" }],
+          "beats": [1, 3]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}

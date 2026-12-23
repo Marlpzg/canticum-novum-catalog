@@ -6,29 +6,20 @@ talk after.
 
 The chords of the songs below were written for this catalog.
 
-## es-noche-de-paz
+## es-campana-sobre-campana
 
-Public domain.
+Public domain in El Salvador (anonymous, published over 70 years ago).
 
-- Music: Franz Xaver Gruber (1787-1863).
-- Original German text: Joseph Mohr (1792-1848).
-- Spanish text: Federico Fliedner (1845-1901), credited in <https://www.hymnary.org/text/noche_de_paz_noche_de_amor>.
-- Verses 2 and 3: no author named, printed with the first in *El Himnario Evangélico*, 1893, no. 48: <https://archive.org/details/elhimnarioevangl00amer>.
+- Text and music: traditional, Spain. The first verse was printed as "villancico español" in *La Nación*, Santiago de Chile, 13 December 1950: <https://archive.org/details/DiarioLaNacionSantiago_19501213>. A children's play of 1949 has the first line of the refrain as its title.
+- The oldest full print of the refrain found is from 1958. Only the first verse is here.
 
-## la-adeste-fideles
+## es-cantemos-al-amor-de-los-amores
 
-Public domain.
+Public domain in El Salvador (authors dead over 70 years).
 
-- Text and music: credited to John Francis Wade (1711-1786), *Cantus Diversi*, 1751.
-- Only the four verses in Wade's book are here: <https://hymnary.org/text/adeste_fideles>.
-
-## la-veni-veni-emmanuel
-
-Public domain.
-
-- Text: anonymous, *Psalteriolum Cantionum Catholicarum*, Cologne, 1710.
-- Music: anonymous, from a 15th-century French manuscript.
-- Source: <https://en.wikipedia.org/wiki/O_Come,_O_Come,_Emmanuel>.
+- Text: Restituto del Valle Ruiz (1865-1930), hymn of the 22nd International Eucharistic Congress, as printed in *La Ciudad de Dios*, vol. 85, 1911: <https://archive.org/details/laciudaddedios85madruoft>.
+- Music: Ignacio Busca de Sagastizábal (1868-1950), 1911.
+- The verses that begin "Unamos nuestra voz", "Los que buscáis" and "Que abrase nuestro ser" aren't in that print, so they aren't here.
 
 ## es-cerca-de-ti-senor
 
@@ -46,6 +37,23 @@ Public domain.
 - Verse and music: no author named, in *Cánticos espirituales con música*, Revista Católica, 1916, no. 50: <https://archive.org/details/b19151652>.
 - Only the verse printed there is here.
 
+## es-los-peces-en-el-rio
+
+Public domain in El Salvador (anonymous, published over 70 years ago).
+
+- Verse: traditional, Spain, in *Folk-lore español*, vol. 2, 1884: <https://archive.org/details/folkloreespaol02mach>.
+- Refrain and music: traditional, no author known. The refrain is quoted in *Teatro español*, 1949: <https://archive.org/details/teatroespanol0064unse>.
+- Only the verse found in an old print is here.
+
+## es-noche-de-paz
+
+Public domain.
+
+- Music: Franz Xaver Gruber (1787-1863).
+- Original German text: Joseph Mohr (1792-1848).
+- Spanish text: Federico Fliedner (1845-1901), credited in <https://www.hymnary.org/text/noche_de_paz_noche_de_amor>.
+- Verses 2 and 3: no author named, printed with the first in *El Himnario Evangélico*, 1893, no. 48: <https://archive.org/details/elhimnarioevangl00amer>.
+
 ## es-posadas
 
 Public domain.
@@ -59,6 +67,14 @@ Public domain.
 
 - Text and music: no author named, in *Cánticos espirituales con música*, Revista Católica, 1916, no. 282, which takes it from the 1908 edition: <https://archive.org/details/b19151652>.
 - Only the verse printed there is here.
+
+## es-tu-reinaras
+
+Public domain in El Salvador (composer dead over 70 years; anonymous words published over 70 years ago).
+
+- Music: François-Xavier Moreau (1816-1897).
+- Spanish text: anonymous, about 1927. The first verse is quoted in *La verdad sobre Méjico*, 1928: <https://archive.org/details/laverdadsobremej00mari>, and in *Cristo Rey en México*, 1953: <https://archive.org/details/cristoreyenmexic189monu>. The refrain is quoted in *The Trail of Danger*, 1934: <https://archive.org/details/trailofdanger0000will>.
+- Only the first verse and the refrain are here.
 
 ## es-venid-fieles-todos
 
@@ -80,3 +96,25 @@ Public domain.
 
 - Text and music: no author named, in *Cánticos espirituales con música*, Revista Católica, 1916, no. 281, which takes it from the 1908 edition: <https://archive.org/details/b19151652>.
 - Only the verse printed there is here.
+
+## es-vuestro-cuerpo-sacrosanto
+
+Public domain.
+
+- Text: no author named, in *El Mensagero del Pueblo*, Montevideo, July-December 1872, pages 285-286: <https://archive.org/details/elmensagerodelpu4104unse>.
+- Music: no composer named, in *Cánticos espirituales con música*, Revista Católica, 1916, no. 295: <https://archive.org/details/b19151652>.
+
+## la-adeste-fideles
+
+Public domain.
+
+- Text and music: credited to John Francis Wade (1711-1786), *Cantus Diversi*, 1751.
+- Only the four verses in Wade's book are here: <https://hymnary.org/text/adeste_fideles>.
+
+## la-veni-veni-emmanuel
+
+Public domain.
+
+- Text: anonymous, *Psalteriolum Cantionum Catholicarum*, Cologne, 1710.
+- Music: anonymous, from a 15th-century French manuscript.
+- Source: <https://en.wikipedia.org/wiki/O_Come,_O_Come,_Emmanuel>.

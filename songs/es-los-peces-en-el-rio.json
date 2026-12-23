@@ -1,0 +1,117 @@
+{
+  "schema": 2,
+  "id": "es-los-peces-en-el-rio",
+  "version": 1,
+  "header": {
+    "title": "Los peces en el río",
+    "authors": [],
+    "language": "es",
+    "key": "Em",
+    "measure": "4/4",
+    "tempo": 88,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "communion",
+        "recessional"
+      ],
+      "seasons": [
+        "christmas"
+      ],
+      "themes": [
+        "nativity"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Pero mira cómo beben\nlos peces en el río,\npero mira cómo beben\npor ver a Dios nacido.\nBeben y beben\ny vuelven a beber\nlos peces en el río\npor ver a Dios nacer.",
+      "bars": [
+        {
+          "at": 15,
+          "chords": [{ "at": 15, "c": "Em" }]
+        },
+        {
+          "at": 37,
+          "chords": [{ "at": 37, "c": "B7" }]
+        },
+        {
+          "at": 57,
+          "chords": []
+        },
+        {
+          "at": 80,
+          "chords": [{ "at": 80, "c": "Em" }]
+        },
+        {
+          "at": 94,
+          "chords": []
+        },
+        {
+          "at": 114,
+          "chords": [{ "at": 114, "c": "B7" }]
+        },
+        {
+          "at": 134,
+          "chords": []
+        },
+        {
+          "at": 155,
+          "chords": [{ "at": 155, "c": "Em" }]
+        }
+      ]
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "La Virgen lava pañales\ny los tiende en el romero,\ny los pajaritos cantan\ny el agua se va riendo.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "Em" }]
+        },
+        {
+          "at": 17,
+          "chords": [{ "at": 17, "c": "B7" }]
+        },
+        {
+          "at": 23,
+          "chords": []
+        },
+        {
+          "at": 44,
+          "chords": [{ "at": 44, "c": "Em" }]
+        },
+        {
+          "at": 50,
+          "chords": []
+        },
+        {
+          "at": 66,
+          "chords": [{ "at": 66, "c": "B7" }]
+        },
+        {
+          "at": 73,
+          "chords": []
+        },
+        {
+          "at": 91,
+          "chords": [{ "at": 91, "c": "Em" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}

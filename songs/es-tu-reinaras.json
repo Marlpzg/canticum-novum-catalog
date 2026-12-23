@@ -1,0 +1,133 @@
+{
+  "schema": 2,
+  "id": "es-tu-reinaras",
+  "version": 1,
+  "header": {
+    "title": "Tú reinarás",
+    "authors": [
+      "François-Xavier Moreau"
+    ],
+    "language": "es",
+    "key": "D",
+    "measure": "4/4",
+    "tempo": 88,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "entrance",
+        "recessional"
+      ],
+      "seasons": [],
+      "themes": [
+        "christ_king"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Tú reinarás, este es el grito\nque ardiente exhala nuestra fe;\nTú reinarás, oh Rey bendito,\npues Tú dijiste: reinaré.",
+      "bars": [
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "D" }]
+        },
+        {
+          "at": 24,
+          "chords": []
+        },
+        {
+          "at": 45,
+          "chords": [{ "at": 45, "c": "G" }]
+        },
+        {
+          "at": 58,
+          "chords": [{ "at": 58, "c": "A7" }]
+        },
+        {
+          "at": 70,
+          "chords": [{ "at": 70, "c": "D" }]
+        },
+        {
+          "at": 85,
+          "chords": []
+        },
+        {
+          "at": 101,
+          "chords": [{ "at": 101, "c": "E7" }]
+        },
+        {
+          "at": 113,
+          "chords": [{ "at": 113, "c": "A7" }]
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Reine Jesús por siempre,\nreine su corazón,\nen nuestra patria, en nuestro suelo,\nque es de María la nación;\nen nuestra patria, en nuestro suelo,\nque es de María la nación.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "D" }]
+        },
+        {
+          "at": 16,
+          "chords": [{ "at": 16, "c": "A7" }]
+        },
+        {
+          "at": 25,
+          "chords": []
+        },
+        {
+          "at": 38,
+          "chords": [{ "at": 38, "c": "D" }]
+        },
+        {
+          "at": 54,
+          "chords": []
+        },
+        {
+          "at": 73,
+          "chords": [{ "at": 73, "c": "G" }]
+        },
+        {
+          "at": 92,
+          "chords": [{ "at": 92, "c": "D" }]
+        },
+        {
+          "at": 101,
+          "chords": [{ "at": 101, "c": "A7" }]
+        },
+        {
+          "at": 118,
+          "chords": [{ "at": 118, "c": "G" }]
+        },
+        {
+          "at": 137,
+          "chords": [{ "at": 137, "c": "D" }]
+        },
+        {
+          "at": 156,
+          "chords": [{ "at": 156, "c": "A7" }]
+        },
+        {
+          "at": 165,
+          "chords": [{ "at": 165, "c": "D" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}
