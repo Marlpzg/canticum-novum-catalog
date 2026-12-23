@@ -45,6 +45,12 @@ Public domain in El Salvador (anonymous, published over 70 years ago).
 - Refrain and music: traditional, no author known. The refrain is quoted in *Teatro español*, 1949: <https://archive.org/details/teatroespanol0064unse>.
 - Only the verse found in an old print is here.
 
+## es-luna-de-xelaju
+
+Public domain in El Salvador (author dead over 70 years).
+
+- Text and music: Paco Pérez (Francisco Pérez Muñoz), Guatemala, 1944. He died on 27 October 1951: <https://en.wikipedia.org/wiki/Paco_P%C3%A9rez_(musician)>. No other author of the words is named in the sources found.
+
 ## es-noche-de-paz
 
 Public domain.

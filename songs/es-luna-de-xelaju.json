@@ -1,0 +1,356 @@
+{
+  "schema": 2,
+  "id": "es-luna-de-xelaju",
+  "version": 1,
+  "header": {
+    "title": "Luna de Xelajú",
+    "authors": [
+      "Paco Pérez"
+    ],
+    "language": "es",
+    "key": "Am",
+    "measure": "3/4",
+    "tempo": 132,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [],
+      "seasons": [],
+      "themes": []
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Luna gardenia de plata,\nque en mi serenata te vuelves canción;\ntú que me viste cantando\nme ves hoy llorando mi desilusión.\nCalles bañadas de luna\nque fueron la cuna de mi juventud,\nvengo a cantarle a mi amada\nla luna plateada de mi Xelajú.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "Am" }]
+        },
+        {
+          "at": 8,
+          "chords": []
+        },
+        {
+          "at": 17,
+          "chords": []
+        },
+        {
+          "at": 31,
+          "chords": []
+        },
+        {
+          "at": 38,
+          "chords": []
+        },
+        {
+          "at": 46,
+          "chords": []
+        },
+        {
+          "at": 57,
+          "chords": [{ "at": 57, "c": "Dm" }]
+        },
+        {
+          "at": 63,
+          "chords": [{ "at": 63, "c": "E7" }]
+        },
+        {
+          "at": 73,
+          "chords": []
+        },
+        {
+          "at": 82,
+          "chords": []
+        },
+        {
+          "at": 91,
+          "chords": []
+        },
+        {
+          "at": 102,
+          "chords": []
+        },
+        {
+          "at": 111,
+          "chords": []
+        },
+        {
+          "at": 117,
+          "chords": [{ "at": 117, "c": "Am" }]
+        },
+        {
+          "at": 122,
+          "chords": [{ "at": 122, "c": "E7" }]
+        },
+        {
+          "at": 123,
+          "chords": [{ "at": 123, "c": "Am" }]
+        },
+        {
+          "at": 132,
+          "chords": []
+        },
+        {
+          "at": 141,
+          "chords": []
+        },
+        {
+          "at": 150,
+          "chords": []
+        },
+        {
+          "at": 160,
+          "chords": []
+        },
+        {
+          "at": 168,
+          "chords": []
+        },
+        {
+          "at": 176,
+          "chords": [{ "at": 176, "c": "Dm" }]
+        },
+        {
+          "at": 181,
+          "chords": [{ "at": 181, "c": "E7" }]
+        },
+        {
+          "at": 192,
+          "chords": []
+        },
+        {
+          "at": 204,
+          "chords": [{ "at": 204, "c": "Am" }]
+        },
+        {
+          "at": 212,
+          "chords": []
+        },
+        {
+          "at": 220,
+          "chords": [{ "at": 220, "c": "E7" }]
+        },
+        {
+          "at": 229,
+          "chords": []
+        },
+        {
+          "at": 236,
+          "chords": [{ "at": 236, "c": "Am" }]
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Luna de Xelajú,\nque supiste alumbrar\nen mis noches de pena\npor una morena de dulce mirar.\nLuna de Xelajú,\nme diste inspiración:\nla canción que hoy te canto,\nregada con llanto de mi corazón.\nEn mi vida no habrá\nmás cariño que tú, mi amor,\nporque no eres ingrata,\nmi luna de plata,\nluna de Xelajú.\nLuna que me alumbró\nen mis noches de amor,\nhoy consuela mi pena\npor una morena\nque me abandonó.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "A" }]
+        },
+        {
+          "at": 8,
+          "chords": []
+        },
+        {
+          "at": 12,
+          "chords": []
+        },
+        {
+          "at": 22,
+          "chords": []
+        },
+        {
+          "at": 32,
+          "chords": []
+        },
+        {
+          "at": 44,
+          "chords": []
+        },
+        {
+          "at": 54,
+          "chords": []
+        },
+        {
+          "at": 63,
+          "chords": []
+        },
+        {
+          "at": 69,
+          "chords": []
+        },
+        {
+          "at": 77,
+          "chords": []
+        },
+        {
+          "at": 85,
+          "chords": [{ "at": 85, "c": "E7" }]
+        },
+        {
+          "at": 90,
+          "chords": []
+        },
+        {
+          "at": 98,
+          "chords": []
+        },
+        {
+          "at": 102,
+          "chords": []
+        },
+        {
+          "at": 109,
+          "chords": []
+        },
+        {
+          "at": 122,
+          "chords": []
+        },
+        {
+          "at": 134,
+          "chords": []
+        },
+        {
+          "at": 150,
+          "chords": [{ "at": 150, "c": "A" }]
+        },
+        {
+          "at": 159,
+          "chords": []
+        },
+        {
+          "at": 168,
+          "chords": [{ "at": 168, "c": "E7" }]
+        },
+        {
+          "at": 178,
+          "chords": []
+        },
+        {
+          "at": 185,
+          "chords": [{ "at": 185, "c": "A" }]
+        },
+        {
+          "at": 190,
+          "chords": []
+        },
+        {
+          "at": 196,
+          "chords": []
+        },
+        {
+          "at": 206,
+          "chords": []
+        },
+        {
+          "at": 216,
+          "chords": []
+        },
+        {
+          "at": 225,
+          "chords": []
+        },
+        {
+          "at": 233,
+          "chords": []
+        },
+        {
+          "at": 245,
+          "chords": []
+        },
+        {
+          "at": 255,
+          "chords": [{ "at": 255, "c": "A7" }]
+        },
+        {
+          "at": 265,
+          "chords": []
+        },
+        {
+          "at": 273,
+          "chords": []
+        },
+        {
+          "at": 280,
+          "chords": []
+        },
+        {
+          "at": 288,
+          "chords": []
+        },
+        {
+          "at": 292,
+          "chords": [{ "at": 292, "c": "D" }]
+        },
+        {
+          "at": 296,
+          "chords": []
+        },
+        {
+          "at": 305,
+          "chords": []
+        },
+        {
+          "at": 312,
+          "chords": [{ "at": 312, "c": "F" }]
+        },
+        {
+          "at": 323,
+          "chords": []
+        },
+        {
+          "at": 334,
+          "chords": [{ "at": 334, "c": "A" }]
+        },
+        {
+          "at": 339,
+          "chords": [{ "at": 339, "c": "F#7" }]
+        },
+        {
+          "at": 346,
+          "chords": [{ "at": 346, "c": "Bm" }]
+        },
+        {
+          "at": 355,
+          "chords": []
+        },
+        {
+          "at": 364,
+          "chords": []
+        },
+        {
+          "at": 370,
+          "chords": [{ "at": 370, "c": "E7" }]
+        },
+        {
+          "at": 379,
+          "chords": []
+        },
+        {
+          "at": 386,
+          "chords": []
+        },
+        {
+          "at": 388,
+          "chords": [{ "at": 388, "c": "A" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}
