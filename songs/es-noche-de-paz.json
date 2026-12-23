@@ -1,0 +1,146 @@
+{
+  "schema": 2,
+  "id": "es-noche-de-paz",
+  "version": 1,
+  "header": {
+    "title": "Noche de paz",
+    "authors": [
+      "Joseph Mohr",
+      "Franz Xaver Gruber",
+      "Federico Fliedner"
+    ],
+    "language": "es",
+    "key": "G",
+    "measure": "3/4",
+    "tempo": 84,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "offertory",
+        "communion",
+        "recessional"
+      ],
+      "seasons": [
+        "christmas"
+      ],
+      "themes": [
+        "nativity"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Noche de paz, noche de amor,\ntodo duerme en derredor.\nEntre los astros que esparcen su luz,\nbella anunciando al niñito Jesús,\nbrilla la estrella de paz,\nbrilla la estrella de paz.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }]
+        },
+        {
+          "at": 9,
+          "chords": []
+        },
+        {
+          "at": 14,
+          "chords": []
+        },
+        {
+          "at": 24,
+          "chords": []
+        },
+        {
+          "at": 29,
+          "chords": [{ "at": 29, "c": "D" }]
+        },
+        {
+          "at": 34,
+          "chords": []
+        },
+        {
+          "at": 44,
+          "chords": [{ "at": 44, "c": "G" }]
+        },
+        {
+          "at": 49,
+          "chords": []
+        },
+        {
+          "at": 54,
+          "chords": [{ "at": 54, "c": "C" }]
+        },
+        {
+          "at": 64,
+          "chords": []
+        },
+        {
+          "at": 77,
+          "chords": [{ "at": 77, "c": "G" }]
+        },
+        {
+          "at": 87,
+          "chords": []
+        },
+        {
+          "at": 92,
+          "chords": [{ "at": 92, "c": "C" }]
+        },
+        {
+          "at": 102,
+          "chords": []
+        },
+        {
+          "at": 114,
+          "chords": [{ "at": 114, "c": "G" }]
+        },
+        {
+          "at": 121,
+          "chords": []
+        },
+        {
+          "at": 126,
+          "chords": [{ "at": 126, "c": "D" }]
+        },
+        {
+          "at": 138,
+          "chords": []
+        },
+        {
+          "at": 148,
+          "chords": [{ "at": 148, "c": "G" }]
+        },
+        {
+          "at": 152,
+          "chords": []
+        },
+        {
+          "at": 153,
+          "chords": []
+        },
+        {
+          "at": 165,
+          "chords": [{ "at": 165, "c": "D" }]
+        },
+        {
+          "at": 175,
+          "chords": [{ "at": 175, "c": "G" }]
+        },
+        {
+          "at": 179,
+          "chords": []
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1"
+  ],
+  "provenance": {
+    "source": "editor"
+  }
+}

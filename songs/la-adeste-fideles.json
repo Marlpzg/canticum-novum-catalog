@@ -1,0 +1,338 @@
+{
+  "schema": 2,
+  "id": "la-adeste-fideles",
+  "version": 1,
+  "header": {
+    "title": "Adeste fideles",
+    "authors": [
+      "John Francis Wade"
+    ],
+    "language": "la",
+    "key": "G",
+    "measure": "4/4",
+    "tempo": 92,
+    "rhythm": {
+      "guitar": "g-44-folk-8",
+      "piano": "p-44-pulse-8"
+    },
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "entrance",
+        "offertory",
+        "recessional"
+      ],
+      "seasons": [
+        "christmas"
+      ],
+      "themes": [
+        "nativity"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Adeste fideles, læti triumphantes,\nvenite, venite in Bethlehem.\nNatum videte Regem angelorum.",
+      "bars": [
+        {
+          "at": 1,
+          "chords": [{ "at": 1, "c": "G" }]
+        },
+        {
+          "at": 9,
+          "chords": [{ "at": 9, "c": "D" }]
+        },
+        {
+          "at": 16,
+          "chords": [{ "at": 16, "c": "G" }, { "at": 24, "c": "C" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 26,
+          "chords": [{ "at": 26, "c": "G" }, { "at": 30, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 37,
+          "chords": [{ "at": 37, "c": "Em" }, { "at": 43, "c": "A" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 45,
+          "chords": [{ "at": 45, "c": "D" }]
+        },
+        {
+          "at": 57,
+          "chords": [{ "at": 57, "c": "A" }],
+          "beats": [3]
+        },
+        {
+          "at": 59,
+          "chords": [{ "at": 59, "c": "D" }]
+        },
+        {
+          "at": 64,
+          "chords": [{ "at": 64, "c": "G" }]
+        },
+        {
+          "at": 72,
+          "chords": [{ "at": 72, "c": "D" }, { "at": 74, "c": "G" }]
+        },
+        {
+          "at": 77,
+          "chords": [{ "at": 77, "c": "D" }, { "at": 83, "c": "Em" }, { "at": 85, "c": "A" }],
+          "beats": [1, 3, 4]
+        },
+        {
+          "at": 87,
+          "chords": [{ "at": 87, "c": "D" }]
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Venite adoremus,\nvenite adoremus,\nvenite adoremus Dominum.",
+      "bars": [
+        {
+          "at": 2,
+          "chords": [{ "at": 2, "c": "G" }]
+        },
+        {
+          "at": 10,
+          "chords": []
+        },
+        {
+          "at": 19,
+          "chords": [{ "at": 19, "c": "G" }, { "at": 25, "c": "C" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 27,
+          "chords": [{ "at": 27, "c": "G" }, { "at": 29, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 36,
+          "chords": [{ "at": 36, "c": "C" }]
+        },
+        {
+          "at": 44,
+          "chords": [{ "at": 44, "c": "D" }, { "at": 46, "c": "G" }, { "at": 50, "c": "C" }],
+          "beats": [1, 3, 4]
+        },
+        {
+          "at": 52,
+          "chords": [{ "at": 52, "c": "G" }, { "at": 53, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 54,
+          "chords": [{ "at": 54, "c": "G" }]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "label": "2",
+      "text": "Deum de Deo, lumen de lumine,\ngestant puellæ viscera.\nDeum verum, genitum non factum.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }]
+        },
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "D" }]
+        },
+        {
+          "at": 13,
+          "chords": [{ "at": 13, "c": "G" }, { "at": 22, "c": "C" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 24,
+          "chords": [{ "at": 24, "c": "G" }, { "at": 26, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 30,
+          "chords": [{ "at": 30, "c": "Em" }, { "at": 38, "c": "A" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 40,
+          "chords": [{ "at": 40, "c": "D" }]
+        },
+        {
+          "at": 48,
+          "chords": [{ "at": 48, "c": "A" }],
+          "beats": [3]
+        },
+        {
+          "at": 50,
+          "chords": [{ "at": 50, "c": "D" }]
+        },
+        {
+          "at": 54,
+          "chords": [{ "at": 54, "c": "G" }]
+        },
+        {
+          "at": 59,
+          "chords": [{ "at": 59, "c": "D" }, { "at": 61, "c": "G" }]
+        },
+        {
+          "at": 66,
+          "chords": [{ "at": 66, "c": "D" }, { "at": 70, "c": "Em" }, { "at": 74, "c": "A" }],
+          "beats": [1, 3, 4]
+        },
+        {
+          "at": 78,
+          "chords": [{ "at": 78, "c": "D" }]
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "label": "3",
+      "text": "Cantet nunc io, chorus angelorum;\ncantet nunc aula cælestium:\nGloria, gloria in excelsis Deo.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }]
+        },
+        {
+          "at": 12,
+          "chords": [{ "at": 12, "c": "D" }]
+        },
+        {
+          "at": 16,
+          "chords": [{ "at": 16, "c": "G" }, { "at": 25, "c": "C" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 27,
+          "chords": [{ "at": 27, "c": "G" }, { "at": 29, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 34,
+          "chords": [{ "at": 34, "c": "Em" }, { "at": 41, "c": "A" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 46,
+          "chords": [{ "at": 46, "c": "D" }]
+        },
+        {
+          "at": 56,
+          "chords": [{ "at": 56, "c": "A" }],
+          "beats": [3]
+        },
+        {
+          "at": 58,
+          "chords": [{ "at": 58, "c": "D" }]
+        },
+        {
+          "at": 62,
+          "chords": [{ "at": 62, "c": "G" }]
+        },
+        {
+          "at": 70,
+          "chords": [{ "at": 70, "c": "D" }, { "at": 73, "c": "G" }]
+        },
+        {
+          "at": 77,
+          "chords": [{ "at": 77, "c": "D" }, { "at": 82, "c": "Em" }, { "at": 85, "c": "A" }],
+          "beats": [1, 3, 4]
+        },
+        {
+          "at": 89,
+          "chords": [{ "at": 89, "c": "D" }]
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "label": "4",
+      "text": "Ergo qui natus die hodierna,\nJesu, tibi sit gloria;\nPatris æterni Verbum caro factum.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }]
+        },
+        {
+          "at": 9,
+          "chords": [{ "at": 9, "c": "D" }]
+        },
+        {
+          "at": 15,
+          "chords": [{ "at": 15, "c": "G" }, { "at": 21, "c": "C" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 23,
+          "chords": [{ "at": 23, "c": "G" }, { "at": 25, "c": "D" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 29,
+          "chords": [{ "at": 29, "c": "Em" }, { "at": 35, "c": "A" }],
+          "beats": [1, 4]
+        },
+        {
+          "at": 37,
+          "chords": [{ "at": 37, "c": "D" }]
+        },
+        {
+          "at": 47,
+          "chords": [{ "at": 47, "c": "A" }],
+          "beats": [3]
+        },
+        {
+          "at": 49,
+          "chords": [{ "at": 49, "c": "D" }]
+        },
+        {
+          "at": 52,
+          "chords": [{ "at": 52, "c": "G" }]
+        },
+        {
+          "at": 60,
+          "chords": [{ "at": 60, "c": "D" }, { "at": 63, "c": "G" }]
+        },
+        {
+          "at": 66,
+          "chords": [{ "at": 66, "c": "D" }, { "at": 73, "c": "Em" }, { "at": 75, "c": "A" }],
+          "beats": [1, 3, 4]
+        },
+        {
+          "at": 78,
+          "chords": [{ "at": 78, "c": "D" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1",
+    "chorus",
+    "v2",
+    "chorus",
+    "v3",
+    "chorus",
+    "v4",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "editor"
+  }
+}

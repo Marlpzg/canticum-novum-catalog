@@ -1,0 +1,194 @@
+{
+  "schema": 2,
+  "id": "la-veni-veni-emmanuel",
+  "version": 1,
+  "header": {
+    "title": "Veni, veni, Emmanuel",
+    "authors": [],
+    "language": "la",
+    "key": "Em",
+    "measure": "4/4",
+    "tempo": 80,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "entrance",
+        "offertory",
+        "communion"
+      ],
+      "seasons": [
+        "advent"
+      ],
+      "themes": [
+        "o_antiphons"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Veni, veni, Emmanuel,\ncaptivum solve Israel,\nqui gemit in exilio,\nprivatus Dei Filio.",
+      "bars": [
+        {
+          "at": 2,
+          "chords": [{ "at": 2, "c": "Em" }, { "at": 8, "c": "G" }]
+        },
+        {
+          "at": 14,
+          "chords": [{ "at": 14, "c": "Am" }, { "at": 16, "c": "D" }, { "at": 18, "c": "G" }],
+          "beats": [1, 2, 3]
+        },
+        {
+          "at": 25,
+          "chords": [{ "at": 25, "c": "Am" }, { "at": 31, "c": "Em" }]
+        },
+        {
+          "at": 37,
+          "chords": [{ "at": 37, "c": "Bm" }, { "at": 41, "c": "Em" }]
+        },
+        {
+          "at": 49,
+          "chords": [{ "at": 49, "c": "Am" }, { "at": 55, "c": "Em" }]
+        },
+        {
+          "at": 60,
+          "chords": [{ "at": 60, "c": "D" }, { "at": 63, "c": "G" }]
+        },
+        {
+          "at": 69,
+          "chords": [{ "at": 69, "c": "Am" }, { "at": 75, "c": "Em" }]
+        },
+        {
+          "at": 79,
+          "chords": [{ "at": 79, "c": "Bm" }, { "at": 83, "c": "Em" }]
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Gaude! Gaude! Emmanuel\nnascetur pro te, Israel.",
+      "bars": [
+        {
+          "at": 3,
+          "chords": [{ "at": 3, "c": "D" }]
+        },
+        {
+          "at": 10,
+          "chords": [{ "at": 10, "c": "Em" }]
+        },
+        {
+          "at": 16,
+          "chords": [{ "at": 16, "c": "Am" }, { "at": 18, "c": "D" }, { "at": 20, "c": "G" }],
+          "beats": [1, 2, 3]
+        },
+        {
+          "at": 26,
+          "chords": [{ "at": 26, "c": "Am" }, { "at": 32, "c": "Em" }]
+        },
+        {
+          "at": 40,
+          "chords": [{ "at": 40, "c": "Bm" }, { "at": 44, "c": "Em" }]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "label": "2",
+      "text": "Veni, o Iesse Virgula,\nex hostis tuos ungula,\nde specu tuos tartari\neduc et antro barathri.",
+      "bars": [
+        {
+          "at": 2,
+          "chords": [{ "at": 2, "c": "Em" }, { "at": 8, "c": "G" }]
+        },
+        {
+          "at": 14,
+          "chords": [{ "at": 14, "c": "Am" }, { "at": 17, "c": "D" }, { "at": 19, "c": "G" }],
+          "beats": [1, 2, 3]
+        },
+        {
+          "at": 26,
+          "chords": [{ "at": 26, "c": "Am" }, { "at": 33, "c": "Em" }]
+        },
+        {
+          "at": 38,
+          "chords": [{ "at": 38, "c": "Bm" }, { "at": 42, "c": "Em" }]
+        },
+        {
+          "at": 49,
+          "chords": [{ "at": 49, "c": "Am" }, { "at": 55, "c": "Em" }]
+        },
+        {
+          "at": 60,
+          "chords": [{ "at": 60, "c": "D" }, { "at": 65, "c": "G" }]
+        },
+        {
+          "at": 69,
+          "chords": [{ "at": 69, "c": "Am" }, { "at": 76, "c": "Em" }]
+        },
+        {
+          "at": 82,
+          "chords": [{ "at": 82, "c": "Bm" }, { "at": 88, "c": "Em" }]
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "label": "3",
+      "text": "Veni, clavis Davidica,\nregna reclude cælica,\nfac iter tutum superum,\net claude vias inferum.",
+      "bars": [
+        {
+          "at": 2,
+          "chords": [{ "at": 2, "c": "Em" }, { "at": 9, "c": "G" }]
+        },
+        {
+          "at": 15,
+          "chords": [{ "at": 15, "c": "Am" }, { "at": 17, "c": "D" }, { "at": 19, "c": "G" }],
+          "beats": [1, 2, 3]
+        },
+        {
+          "at": 25,
+          "chords": [{ "at": 25, "c": "Am" }, { "at": 31, "c": "Em" }]
+        },
+        {
+          "at": 37,
+          "chords": [{ "at": 37, "c": "Bm" }, { "at": 41, "c": "Em" }]
+        },
+        {
+          "at": 49,
+          "chords": [{ "at": 49, "c": "Am" }, { "at": 54, "c": "Em" }]
+        },
+        {
+          "at": 60,
+          "chords": [{ "at": 60, "c": "D" }, { "at": 64, "c": "G" }]
+        },
+        {
+          "at": 72,
+          "chords": [{ "at": 72, "c": "Am" }, { "at": 79, "c": "Em" }]
+        },
+        {
+          "at": 84,
+          "chords": [{ "at": 84, "c": "Bm" }, { "at": 88, "c": "Em" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1",
+    "chorus",
+    "v2",
+    "chorus",
+    "v3",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "editor"
+  }
+}
