@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "id": "es-noche-de-paz",
-  "version": 1,
+  "version": 2,
   "header": {
     "title": "Noche de paz",
     "authors": [
@@ -135,10 +135,220 @@
           "chords": []
         }
       ]
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "label": "2",
+      "text": "Noche de paz, noche de amor,\nen el campo al pastor\ncoros celestes proclaman salud,\ngracias y glorias en su plenitud,\npor nuestro buen Redentor,\npor nuestro buen Redentor.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }]
+        },
+        {
+          "at": 9,
+          "chords": []
+        },
+        {
+          "at": 14,
+          "chords": []
+        },
+        {
+          "at": 24,
+          "chords": []
+        },
+        {
+          "at": 29,
+          "chords": [{ "at": 29, "c": "D" }]
+        },
+        {
+          "at": 35,
+          "chords": []
+        },
+        {
+          "at": 41,
+          "chords": [{ "at": 41, "c": "G" }]
+        },
+        {
+          "at": 47,
+          "chords": []
+        },
+        {
+          "at": 51,
+          "chords": [{ "at": 51, "c": "C" }]
+        },
+        {
+          "at": 59,
+          "chords": []
+        },
+        {
+          "at": 69,
+          "chords": [{ "at": 69, "c": "G" }]
+        },
+        {
+          "at": 78,
+          "chords": []
+        },
+        {
+          "at": 83,
+          "chords": [{ "at": 83, "c": "C" }]
+        },
+        {
+          "at": 93,
+          "chords": []
+        },
+        {
+          "at": 104,
+          "chords": [{ "at": 104, "c": "G" }]
+        },
+        {
+          "at": 112,
+          "chords": []
+        },
+        {
+          "at": 117,
+          "chords": [{ "at": 117, "c": "D" }]
+        },
+        {
+          "at": 129,
+          "chords": []
+        },
+        {
+          "at": 139,
+          "chords": [{ "at": 139, "c": "G" }]
+        },
+        {
+          "at": 143,
+          "chords": []
+        },
+        {
+          "at": 144,
+          "chords": []
+        },
+        {
+          "at": 156,
+          "chords": [{ "at": 156, "c": "D" }]
+        },
+        {
+          "at": 166,
+          "chords": [{ "at": 166, "c": "G" }]
+        },
+        {
+          "at": 170,
+          "chords": []
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "label": "3",
+      "text": "Noche de paz, noche de amor,\nved qué bello resplandor\nluce en el rostro del niño Jesús,\nen el pesebre, del mundo la luz,\nastro de eterno fulgor,\nastro de eterno fulgor.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }]
+        },
+        {
+          "at": 9,
+          "chords": []
+        },
+        {
+          "at": 14,
+          "chords": []
+        },
+        {
+          "at": 24,
+          "chords": []
+        },
+        {
+          "at": 29,
+          "chords": [{ "at": 29, "c": "D" }]
+        },
+        {
+          "at": 37,
+          "chords": []
+        },
+        {
+          "at": 43,
+          "chords": [{ "at": 43, "c": "G" }]
+        },
+        {
+          "at": 50,
+          "chords": []
+        },
+        {
+          "at": 54,
+          "chords": [{ "at": 54, "c": "C" }]
+        },
+        {
+          "at": 65,
+          "chords": []
+        },
+        {
+          "at": 76,
+          "chords": [{ "at": 76, "c": "G" }]
+        },
+        {
+          "at": 83,
+          "chords": []
+        },
+        {
+          "at": 88,
+          "chords": [{ "at": 88, "c": "C" }]
+        },
+        {
+          "at": 96,
+          "chords": []
+        },
+        {
+          "at": 107,
+          "chords": [{ "at": 107, "c": "G" }]
+        },
+        {
+          "at": 116,
+          "chords": []
+        },
+        {
+          "at": 121,
+          "chords": [{ "at": 121, "c": "D" }]
+        },
+        {
+          "at": 131,
+          "chords": []
+        },
+        {
+          "at": 140,
+          "chords": [{ "at": 140, "c": "G" }]
+        },
+        {
+          "at": 144,
+          "chords": []
+        },
+        {
+          "at": 145,
+          "chords": []
+        },
+        {
+          "at": 155,
+          "chords": [{ "at": 155, "c": "D" }]
+        },
+        {
+          "at": 164,
+          "chords": [{ "at": 164, "c": "G" }]
+        },
+        {
+          "at": 168,
+          "chords": []
+        }
+      ]
     }
   ],
   "arrangement": [
-    "v1"
+    "v1",
+    "v2",
+    "v3"
   ],
   "provenance": {
     "source": "editor"

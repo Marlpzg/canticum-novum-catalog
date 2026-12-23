@@ -1,0 +1,148 @@
+{
+  "schema": 2,
+  "id": "es-venid-y-vamos-todos",
+  "version": 1,
+  "header": {
+    "title": "Venid y vamos todos",
+    "authors": [],
+    "language": "es",
+    "key": "G",
+    "measure": "6/8",
+    "tempo": 56,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "offertory",
+        "recessional"
+      ],
+      "seasons": [],
+      "themes": [
+        "mary"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Venid y vamos todos\ncon flores a porfía,\ncon flores a María,\nque Madre nuestra es;\ncon flores a María,\nque Madre nuestra es.",
+      "bars": [
+        {
+          "at": 2,
+          "chords": [{ "at": 2, "c": "G" }]
+        },
+        {
+          "at": 14,
+          "chords": [{ "at": 14, "c": "D7" }]
+        },
+        {
+          "at": 24,
+          "chords": []
+        },
+        {
+          "at": 36,
+          "chords": [{ "at": 36, "c": "G" }]
+        },
+        {
+          "at": 45,
+          "chords": []
+        },
+        {
+          "at": 56,
+          "chords": [{ "at": 56, "c": "C" }]
+        },
+        {
+          "at": 65,
+          "chords": [{ "at": 65, "c": "D7" }]
+        },
+        {
+          "at": 79,
+          "chords": [{ "at": 79, "c": "G" }]
+        },
+        {
+          "at": 87,
+          "chords": []
+        },
+        {
+          "at": 98,
+          "chords": [{ "at": 98, "c": "C" }]
+        },
+        {
+          "at": 107,
+          "chords": [{ "at": 107, "c": "D7" }]
+        },
+        {
+          "at": 121,
+          "chords": [{ "at": 121, "c": "G" }]
+        }
+      ]
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "De nuevo aquí nos tienes,\npurísima doncella,\nmás que la luna bella,\npostrados a tus pies;\nmás que la luna bella,\npostrados a tus pies.",
+      "bars": [
+        {
+          "at": 3,
+          "chords": [{ "at": 3, "c": "G" }]
+        },
+        {
+          "at": 18,
+          "chords": [{ "at": 18, "c": "D7" }]
+        },
+        {
+          "at": 28,
+          "chords": []
+        },
+        {
+          "at": 38,
+          "chords": [{ "at": 38, "c": "G" }]
+        },
+        {
+          "at": 49,
+          "chords": [{ "at": 56, "c": "G7" }]
+        },
+        {
+          "at": 61,
+          "chords": [{ "at": 61, "c": "C" }]
+        },
+        {
+          "at": 71,
+          "chords": [{ "at": 71, "c": "D7" }]
+        },
+        {
+          "at": 84,
+          "chords": [{ "at": 84, "c": "G" }]
+        },
+        {
+          "at": 94,
+          "chords": [{ "at": 101, "c": "G7" }]
+        },
+        {
+          "at": 106,
+          "chords": [{ "at": 106, "c": "C" }]
+        },
+        {
+          "at": 116,
+          "chords": [{ "at": 116, "c": "D7" }]
+        },
+        {
+          "at": 129,
+          "chords": [{ "at": 129, "c": "G" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "chorus",
+    "v1",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}

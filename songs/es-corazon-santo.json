@@ -1,0 +1,165 @@
+{
+  "schema": 2,
+  "id": "es-corazon-santo",
+  "version": 1,
+  "header": {
+    "title": "Corazón Santo",
+    "authors": [],
+    "language": "es",
+    "key": "D",
+    "measure": "3/4",
+    "tempo": 116,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "communion",
+        "thanksgiving"
+      ],
+      "seasons": [],
+      "themes": [
+        "sacred_heart"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Corazón Santo,\ntú reinarás;\ntú nuestro encanto\nsiempre serás.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "D" }]
+        },
+        {
+          "at": 8,
+          "chords": []
+        },
+        {
+          "at": 15,
+          "chords": [{ "at": 15, "c": "A7" }]
+        },
+        {
+          "at": 23,
+          "chords": []
+        },
+        {
+          "at": 28,
+          "chords": []
+        },
+        {
+          "at": 41,
+          "chords": [{ "at": 41, "c": "G" }]
+        },
+        {
+          "at": 47,
+          "chords": [{ "at": 47, "c": "D" }, { "at": 55, "c": "A7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 57,
+          "chords": [{ "at": 57, "c": "D" }]
+        }
+      ]
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Venid, cristianos,\ny acá en el suelo,\ncomo en el cielo\nse ve adorar,\ntambién nosotros\nadoraremos,\ny ensalzaremos\nal Dios de paz,\ny ensalzaremos\nal Dios de paz.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "D" }]
+        },
+        {
+          "at": 11,
+          "chords": []
+        },
+        {
+          "at": 19,
+          "chords": []
+        },
+        {
+          "at": 31,
+          "chords": [{ "at": 31, "c": "A7" }]
+        },
+        {
+          "at": 38,
+          "chords": []
+        },
+        {
+          "at": 49,
+          "chords": []
+        },
+        {
+          "at": 55,
+          "chords": []
+        },
+        {
+          "at": 64,
+          "chords": [{ "at": 64, "c": "D" }]
+        },
+        {
+          "at": 69,
+          "chords": []
+        },
+        {
+          "at": 79,
+          "chords": [{ "at": 79, "c": "A7" }]
+        },
+        {
+          "at": 86,
+          "chords": []
+        },
+        {
+          "at": 91,
+          "chords": [{ "at": 91, "c": "D" }]
+        },
+        {
+          "at": 98,
+          "chords": []
+        },
+        {
+          "at": 107,
+          "chords": [{ "at": 107, "c": "G" }]
+        },
+        {
+          "at": 113,
+          "chords": [{ "at": 113, "c": "A7" }]
+        },
+        {
+          "at": 124,
+          "chords": [{ "at": 124, "c": "D" }]
+        },
+        {
+          "at": 129,
+          "chords": []
+        },
+        {
+          "at": 138,
+          "chords": [{ "at": 138, "c": "G" }]
+        },
+        {
+          "at": 144,
+          "chords": [{ "at": 144, "c": "A7" }]
+        },
+        {
+          "at": 155,
+          "chords": [{ "at": 155, "c": "D" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "chorus",
+    "v1",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}

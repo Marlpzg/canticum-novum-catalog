@@ -1,0 +1,198 @@
+{
+  "schema": 2,
+  "id": "es-salve-salve-cantaban-maria",
+  "version": 1,
+  "header": {
+    "title": "Salve, salve, cantaban, María",
+    "authors": [],
+    "language": "es",
+    "key": "G",
+    "measure": "4/4",
+    "tempo": 88,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "offertory",
+        "recessional"
+      ],
+      "seasons": [],
+      "themes": [
+        "mary"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Salve, salve, cantaban, María,\n¿quién más pura que tú? Sólo Dios;\ny en el cielo una voz repetía:\nmás que tú sólo Dios, sólo Dios.\nSalve, salve, cantaban, María,\n¿quién más pura que tú? Sólo Dios;\ny en el cielo una voz repetía:\nmás que tú sólo Dios, sólo Dios,\nmás que tú sólo Dios, sólo Dios.",
+      "bars": [
+        {
+          "at": 7,
+          "chords": [{ "at": 7, "c": "G" }]
+        },
+        {
+          "at": 26,
+          "chords": [{ "at": 26, "c": "C#dim" }, { "at": 28, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 42,
+          "chords": []
+        },
+        {
+          "at": 60,
+          "chords": [{ "at": 60, "c": "D" }]
+        },
+        {
+          "at": 74,
+          "chords": [{ "at": 74, "c": "G" }]
+        },
+        {
+          "at": 92,
+          "chords": [{ "at": 92, "c": "C#dim" }, { "at": 94, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 105,
+          "chords": [{ "at": 105, "c": "D7" }]
+        },
+        {
+          "at": 124,
+          "chords": [{ "at": 124, "c": "D" }]
+        },
+        {
+          "at": 137,
+          "chords": [{ "at": 137, "c": "D7" }]
+        },
+        {
+          "at": 156,
+          "chords": [{ "at": 156, "c": "G" }]
+        },
+        {
+          "at": 172,
+          "chords": [{ "at": 172, "c": "D7" }, { "at": 181, "c": "G" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 190,
+          "chords": [{ "at": 190, "c": "D" }]
+        },
+        {
+          "at": 204,
+          "chords": [{ "at": 204, "c": "D7" }]
+        },
+        {
+          "at": 222,
+          "chords": [{ "at": 222, "c": "G" }]
+        },
+        {
+          "at": 235,
+          "chords": [{ "at": 235, "c": "C" }, { "at": 243, "c": "G" }, { "at": 249, "c": "D" }],
+          "beats": [1, 3, 4]
+        },
+        {
+          "at": 254,
+          "chords": [{ "at": 254, "c": "G" }]
+        },
+        {
+          "at": 268,
+          "chords": [{ "at": 268, "c": "C" }, { "at": 276, "c": "G" }, { "at": 282, "c": "D" }],
+          "beats": [1, 3, 4]
+        },
+        {
+          "at": 287,
+          "chords": [{ "at": 287, "c": "G" }]
+        }
+      ]
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Con torrentes de luz que te inundan,\nlos arcángeles besan tu pie;\nlas estrellas tu frente circundan,\ny hasta Dios con orgullo te ve.\nPues mirándote pura y sin mancha,\nde rodillas los mundos están,\ny tu espíritu arroba y ensancha\ntanta fe, tanto amor, tanto afán.",
+      "bars": [
+        {
+          "at": 6,
+          "chords": [{ "at": 6, "c": "Em" }, { "at": 17, "c": "B7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 30,
+          "chords": [{ "at": 30, "c": "Em" }]
+        },
+        {
+          "at": 43,
+          "chords": [{ "at": 43, "c": "Am" }, { "at": 52, "c": "Em" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 61,
+          "chords": [{ "at": 61, "c": "B7" }]
+        },
+        {
+          "at": 72,
+          "chords": [{ "at": 72, "c": "Em" }, { "at": 83, "c": "B7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 93,
+          "chords": [{ "at": 93, "c": "Em" }]
+        },
+        {
+          "at": 109,
+          "chords": [{ "at": 109, "c": "G" }, { "at": 120, "c": "D7" }],
+          "beats": [1, 3]
+        },
+        {
+          "at": 129,
+          "chords": [{ "at": 129, "c": "G" }]
+        },
+        {
+          "at": 140,
+          "chords": [{ "at": 140, "c": "F#7" }]
+        },
+        {
+          "at": 159,
+          "chords": [{ "at": 159, "c": "B7" }]
+        },
+        {
+          "at": 172,
+          "chords": [{ "at": 172, "c": "F#7" }]
+        },
+        {
+          "at": 192,
+          "chords": [{ "at": 192, "c": "B7" }]
+        },
+        {
+          "at": 204,
+          "chords": [{ "at": 204, "c": "Em" }, { "at": 212, "c": "Am" }, { "at": 218, "c": "B7" }],
+          "beats": [1, 3, 4]
+        },
+        {
+          "at": 222,
+          "chords": [{ "at": 222, "c": "Em" }]
+        },
+        {
+          "at": 235,
+          "chords": [{ "at": 246, "c": "B7" }]
+        },
+        {
+          "at": 258,
+          "chords": [{ "at": 258, "c": "Em" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "chorus",
+    "v1",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "schema": 2,
+  "id": "es-venid-pastorcillos",
+  "version": 1,
+  "header": {
+    "title": "Venid, pastorcillos",
+    "authors": [
+      "Francisco Martínez de la Rosa"
+    ],
+    "language": "es",
+    "key": "G",
+    "measure": "3/4",
+    "tempo": 100,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "offertory",
+        "communion",
+        "recessional"
+      ],
+      "seasons": [
+        "christmas"
+      ],
+      "themes": [
+        "nativity"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "chorus",
+      "type": "chorus",
+      "text": "Venid, pastorcillos, venid a adorar\nal Rey de los cielos que nacido está.",
+      "bars": [
+        {
+          "at": 2,
+          "chords": [{ "at": 2, "c": "G" }]
+        },
+        {
+          "at": 13,
+          "chords": []
+        },
+        {
+          "at": 23,
+          "chords": [{ "at": 23, "c": "D7" }]
+        },
+        {
+          "at": 32,
+          "chords": [{ "at": 32, "c": "G" }]
+        },
+        {
+          "at": 39,
+          "chords": []
+        },
+        {
+          "at": 50,
+          "chords": []
+        },
+        {
+          "at": 61,
+          "chords": [{ "at": 61, "c": "D7" }]
+        },
+        {
+          "at": 70,
+          "chords": [{ "at": 70, "c": "G" }]
+        }
+      ]
+    },
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Sin ricas ofrendas no temáis llegar,\nque al Niño le agradan la fe y voluntad.",
+      "bars": [
+        {
+          "at": 4,
+          "chords": [{ "at": 4, "c": "D7" }]
+        },
+        {
+          "at": 11,
+          "chords": [{ "at": 11, "c": "G" }]
+        },
+        {
+          "at": 22,
+          "chords": [{ "at": 22, "c": "D7" }]
+        },
+        {
+          "at": 32,
+          "chords": [{ "at": 32, "c": "G" }]
+        },
+        {
+          "at": 44,
+          "chords": [{ "at": 44, "c": "D7" }]
+        },
+        {
+          "at": 53,
+          "chords": [{ "at": 53, "c": "G" }]
+        },
+        {
+          "at": 63,
+          "chords": [{ "at": 63, "c": "A7" }]
+        },
+        {
+          "at": 73,
+          "chords": [{ "at": 73, "c": "D" }]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "label": "2",
+      "text": "Un rústico techo abrigo le da,\npor cuna un pesebre, por templo un portal.",
+      "bars": [
+        {
+          "at": 3,
+          "chords": [{ "at": 3, "c": "D7" }]
+        },
+        {
+          "at": 11,
+          "chords": [{ "at": 11, "c": "G" }]
+        },
+        {
+          "at": 18,
+          "chords": [{ "at": 18, "c": "D7" }]
+        },
+        {
+          "at": 27,
+          "chords": [{ "at": 27, "c": "G" }]
+        },
+        {
+          "at": 35,
+          "chords": [{ "at": 35, "c": "D7" }]
+        },
+        {
+          "at": 45,
+          "chords": [{ "at": 45, "c": "G" }]
+        },
+        {
+          "at": 56,
+          "chords": [{ "at": 56, "c": "A7" }]
+        },
+        {
+          "at": 69,
+          "chords": [{ "at": 69, "c": "D" }]
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "label": "3",
+      "text": "En lecho de pajas incógnito está\nquien ve las estrellas a sus pies brillar.",
+      "bars": [
+        {
+          "at": 3,
+          "chords": [{ "at": 3, "c": "D7" }]
+        },
+        {
+          "at": 12,
+          "chords": [{ "at": 12, "c": "G" }]
+        },
+        {
+          "at": 20,
+          "chords": [{ "at": 20, "c": "D7" }]
+        },
+        {
+          "at": 30,
+          "chords": [{ "at": 30, "c": "G" }]
+        },
+        {
+          "at": 39,
+          "chords": [{ "at": 39, "c": "D7" }]
+        },
+        {
+          "at": 48,
+          "chords": [{ "at": 48, "c": "G" }]
+        },
+        {
+          "at": 58,
+          "chords": [{ "at": 58, "c": "A7" }]
+        },
+        {
+          "at": 70,
+          "chords": [{ "at": 70, "c": "D" }]
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "type": "verse",
+      "label": "4",
+      "text": "Hermoso lucero le vino a anunciar,\ny magos de Oriente buscándole van.",
+      "bars": [
+        {
+          "at": 3,
+          "chords": [{ "at": 3, "c": "D7" }]
+        },
+        {
+          "at": 10,
+          "chords": [{ "at": 10, "c": "G" }]
+        },
+        {
+          "at": 18,
+          "chords": [{ "at": 18, "c": "D7" }]
+        },
+        {
+          "at": 29,
+          "chords": [{ "at": 29, "c": "G" }]
+        },
+        {
+          "at": 37,
+          "chords": [{ "at": 37, "c": "D7" }]
+        },
+        {
+          "at": 47,
+          "chords": [{ "at": 47, "c": "G" }]
+        },
+        {
+          "at": 57,
+          "chords": [{ "at": 57, "c": "A7" }]
+        },
+        {
+          "at": 65,
+          "chords": [{ "at": 65, "c": "D" }]
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "type": "verse",
+      "label": "5",
+      "text": "Delante se postran del Rey de Judá;\nde incienso, oro y mirra tributo le dan.",
+      "bars": [
+        {
+          "at": 2,
+          "chords": [{ "at": 2, "c": "D7" }]
+        },
+        {
+          "at": 11,
+          "chords": [{ "at": 11, "c": "G" }]
+        },
+        {
+          "at": 23,
+          "chords": [{ "at": 23, "c": "D7" }]
+        },
+        {
+          "at": 32,
+          "chords": [{ "at": 32, "c": "G" }]
+        },
+        {
+          "at": 41,
+          "chords": [{ "at": 41, "c": "D7" }]
+        },
+        {
+          "at": 55,
+          "chords": [{ "at": 55, "c": "G" }]
+        },
+        {
+          "at": 64,
+          "chords": [{ "at": 64, "c": "A7" }]
+        },
+        {
+          "at": 72,
+          "chords": [{ "at": 72, "c": "D" }]
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "chorus",
+    "v1",
+    "chorus",
+    "v2",
+    "chorus",
+    "v3",
+    "chorus",
+    "v4",
+    "chorus",
+    "v5",
+    "chorus"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}

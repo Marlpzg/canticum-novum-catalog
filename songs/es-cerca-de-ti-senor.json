@@ -1,0 +1,448 @@
+{
+  "schema": 2,
+  "id": "es-cerca-de-ti-senor",
+  "version": 1,
+  "header": {
+    "title": "Cerca de ti, Señor",
+    "authors": [
+      "Thomas M. Westrup",
+      "Lowell Mason"
+    ],
+    "language": "es",
+    "key": "G",
+    "measure": "3/4",
+    "tempo": 96,
+    "license": {
+      "status": "public_domain"
+    },
+    "liturgy": {
+      "parts": [
+        "communion",
+        "thanksgiving"
+      ],
+      "seasons": [],
+      "themes": [
+        "trust"
+      ]
+    }
+  },
+  "barsChecked": false,
+  "sections": [
+    {
+      "id": "v1",
+      "type": "verse",
+      "label": "1",
+      "text": "Cerca de ti, Señor,\nquiero morar;\nlo tierno de tu amor\nquiero gozar.\nLlena mi pobre ser,\nlimpia mi corazón,\nhazme tu rostro ver\nen tu mansión.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }]
+        },
+        {
+          "at": 3,
+          "chords": []
+        },
+        {
+          "at": 9,
+          "chords": [{ "at": 9, "c": "C" }]
+        },
+        {
+          "at": 15,
+          "chords": []
+        },
+        {
+          "at": 20,
+          "chords": [{ "at": 20, "c": "G" }]
+        },
+        {
+          "at": 24,
+          "chords": []
+        },
+        {
+          "at": 29,
+          "chords": [{ "at": 29, "c": "D" }]
+        },
+        {
+          "at": 33,
+          "chords": []
+        },
+        {
+          "at": 34,
+          "chords": [{ "at": 34, "c": "G" }]
+        },
+        {
+          "at": 37,
+          "chords": []
+        },
+        {
+          "at": 44,
+          "chords": [{ "at": 44, "c": "C" }]
+        },
+        {
+          "at": 51,
+          "chords": []
+        },
+        {
+          "at": 55,
+          "chords": [{ "at": 55, "c": "G" }]
+        },
+        {
+          "at": 59,
+          "chords": [{ "at": 59, "c": "D" }]
+        },
+        {
+          "at": 64,
+          "chords": [{ "at": 64, "c": "G" }]
+        },
+        {
+          "at": 68,
+          "chords": []
+        },
+        {
+          "at": 69,
+          "chords": []
+        },
+        {
+          "at": 72,
+          "chords": []
+        },
+        {
+          "at": 78,
+          "chords": []
+        },
+        {
+          "at": 84,
+          "chords": []
+        },
+        {
+          "at": 89,
+          "chords": []
+        },
+        {
+          "at": 92,
+          "chords": []
+        },
+        {
+          "at": 99,
+          "chords": []
+        },
+        {
+          "at": 103,
+          "chords": [{ "at": 103, "c": "D" }]
+        },
+        {
+          "at": 108,
+          "chords": [{ "at": 108, "c": "G" }]
+        },
+        {
+          "at": 111,
+          "chords": []
+        },
+        {
+          "at": 117,
+          "chords": [{ "at": 117, "c": "C" }]
+        },
+        {
+          "at": 124,
+          "chords": []
+        },
+        {
+          "at": 128,
+          "chords": [{ "at": 128, "c": "G" }]
+        },
+        {
+          "at": 131,
+          "chords": [{ "at": 131, "c": "D" }]
+        },
+        {
+          "at": 137,
+          "chords": [{ "at": 137, "c": "G" }]
+        },
+        {
+          "at": 142,
+          "chords": []
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "type": "verse",
+      "label": "2",
+      "text": "Pasos inciertos doy,\nel sol se va;\nmas si contigo estoy\nno temo ya.\nHimnos de gratitud\nferviente cantaré,\ny fiel a ti, Jesús,\nsiempre seré.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }]
+        },
+        {
+          "at": 2,
+          "chords": []
+        },
+        {
+          "at": 8,
+          "chords": [{ "at": 8, "c": "C" }]
+        },
+        {
+          "at": 16,
+          "chords": []
+        },
+        {
+          "at": 21,
+          "chords": [{ "at": 21, "c": "G" }]
+        },
+        {
+          "at": 24,
+          "chords": []
+        },
+        {
+          "at": 31,
+          "chords": [{ "at": 31, "c": "D" }]
+        },
+        {
+          "at": 34,
+          "chords": []
+        },
+        {
+          "at": 35,
+          "chords": [{ "at": 35, "c": "G" }]
+        },
+        {
+          "at": 39,
+          "chords": []
+        },
+        {
+          "at": 45,
+          "chords": [{ "at": 45, "c": "C" }]
+        },
+        {
+          "at": 52,
+          "chords": []
+        },
+        {
+          "at": 56,
+          "chords": [{ "at": 56, "c": "G" }]
+        },
+        {
+          "at": 59,
+          "chords": [{ "at": 59, "c": "D" }]
+        },
+        {
+          "at": 64,
+          "chords": [{ "at": 64, "c": "G" }]
+        },
+        {
+          "at": 67,
+          "chords": []
+        },
+        {
+          "at": 68,
+          "chords": []
+        },
+        {
+          "at": 71,
+          "chords": []
+        },
+        {
+          "at": 78,
+          "chords": []
+        },
+        {
+          "at": 83,
+          "chords": []
+        },
+        {
+          "at": 87,
+          "chords": []
+        },
+        {
+          "at": 90,
+          "chords": []
+        },
+        {
+          "at": 97,
+          "chords": []
+        },
+        {
+          "at": 102,
+          "chords": [{ "at": 102, "c": "D" }]
+        },
+        {
+          "at": 106,
+          "chords": [{ "at": 106, "c": "G" }]
+        },
+        {
+          "at": 108,
+          "chords": []
+        },
+        {
+          "at": 115,
+          "chords": [{ "at": 115, "c": "C" }]
+        },
+        {
+          "at": 121,
+          "chords": []
+        },
+        {
+          "at": 126,
+          "chords": [{ "at": 126, "c": "G" }]
+        },
+        {
+          "at": 130,
+          "chords": [{ "at": 130, "c": "D" }]
+        },
+        {
+          "at": 136,
+          "chords": [{ "at": 136, "c": "G" }]
+        },
+        {
+          "at": 139,
+          "chords": []
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "type": "verse",
+      "label": "3",
+      "text": "Día feliz veré\ncreyendo en ti,\nen que habitaré\ncerca de ti.\nMi voz alabará\ntu dulce nombre allí,\ny mi alma gozará\ncerca de ti.",
+      "bars": [
+        {
+          "at": 0,
+          "chords": [{ "at": 0, "c": "G" }]
+        },
+        {
+          "at": 2,
+          "chords": []
+        },
+        {
+          "at": 6,
+          "chords": [{ "at": 6, "c": "C" }]
+        },
+        {
+          "at": 12,
+          "chords": []
+        },
+        {
+          "at": 15,
+          "chords": [{ "at": 15, "c": "G" }]
+        },
+        {
+          "at": 18,
+          "chords": []
+        },
+        {
+          "at": 27,
+          "chords": [{ "at": 27, "c": "D" }]
+        },
+        {
+          "at": 30,
+          "chords": []
+        },
+        {
+          "at": 31,
+          "chords": [{ "at": 31, "c": "G" }]
+        },
+        {
+          "at": 34,
+          "chords": []
+        },
+        {
+          "at": 42,
+          "chords": [{ "at": 42, "c": "C" }]
+        },
+        {
+          "at": 44,
+          "chords": []
+        },
+        {
+          "at": 47,
+          "chords": [{ "at": 47, "c": "G" }]
+        },
+        {
+          "at": 50,
+          "chords": [{ "at": 50, "c": "D" }]
+        },
+        {
+          "at": 56,
+          "chords": [{ "at": 56, "c": "G" }]
+        },
+        {
+          "at": 59,
+          "chords": []
+        },
+        {
+          "at": 60,
+          "chords": []
+        },
+        {
+          "at": 63,
+          "chords": []
+        },
+        {
+          "at": 68,
+          "chords": []
+        },
+        {
+          "at": 72,
+          "chords": []
+        },
+        {
+          "at": 75,
+          "chords": []
+        },
+        {
+          "at": 78,
+          "chords": []
+        },
+        {
+          "at": 84,
+          "chords": []
+        },
+        {
+          "at": 92,
+          "chords": [{ "at": 92, "c": "D" }]
+        },
+        {
+          "at": 97,
+          "chords": [{ "at": 97, "c": "G" }]
+        },
+        {
+          "at": 99,
+          "chords": []
+        },
+        {
+          "at": 107,
+          "chords": [{ "at": 107, "c": "C" }]
+        },
+        {
+          "at": 111,
+          "chords": []
+        },
+        {
+          "at": 114,
+          "chords": [{ "at": 114, "c": "G" }]
+        },
+        {
+          "at": 117,
+          "chords": [{ "at": 117, "c": "D" }]
+        },
+        {
+          "at": 123,
+          "chords": [{ "at": 123, "c": "G" }]
+        },
+        {
+          "at": 126,
+          "chords": []
+        }
+      ]
+    }
+  ],
+  "arrangement": [
+    "v1",
+    "v2",
+    "v3"
+  ],
+  "provenance": {
+    "source": "score"
+  }
+}
