@@ -1,0 +1,23 @@
+name: voice model
+
+# Publishes the voice model that the app downloads. It lives only in this tag.
+on:
+  push:
+    tags: [voice-2]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bring the original and check it
+        run: |
+          curl -fsSL --retry 3 -o voice-2.onnx https://huggingface.co/anyspeech/zipa-small-crctc-500k/resolve/dfe87c97662606fa6db90ad06f627d4363314744/model.int8.onnx
+          echo "d0e28b68164e8b1fbd6105100c01798828aa0855000ce9bbbd1a2cec233adf13  voice-2.onnx" | sha256sum -c
+      - name: Publish it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create voice-2 voice-2.onnx --verify-tag --title voice-2 --notes-file .github/releases/voice-2.md
