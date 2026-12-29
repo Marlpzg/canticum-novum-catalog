@@ -1,0 +1,27 @@
+/* Over viewer.css, for the page that reviews songs (D-113). */
+a { color: var(--accent); }
+a.chip { display: inline-flex; align-items: center; text-decoration: none; margin-top: 1rem; }
+header h1 { margin-top: 1rem; overflow-wrap: anywhere; }
+header a:first-child { display: inline-block; padding: .75rem 0; }
+.proposals { list-style: none; padding: 0; margin-top: 1rem; }
+.proposals li { padding: 1rem 0; border-bottom: 1px solid var(--outline); }
+.proposals a { font-weight: 600; font-size: 1.125rem; }
+.warning { margin-top: .75rem; padding: .75rem 1rem; border: 1px solid var(--accent); border-radius: .75rem; background: var(--soft); overflow-wrap: anywhere; }
+.facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: .75rem 1rem; }
+.facts dt { color: var(--muted); font-size: .875rem; }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+.part { margin: 1.5rem 0; }
+.written { white-space: pre-wrap; overflow-wrap: anywhere; }
+del, ins { text-decoration: none; }
+del { color: var(--muted); text-decoration: line-through; margin-right: .5rem; }
+ins { font-weight: 600; }
+h2 del { display: block; font-size: 1rem; }
+.change { display: block; padding: .125rem .5rem; margin: .125rem 0; border-left: 3px solid var(--outline); overflow-wrap: anywhere; }
+ins.change { border-color: var(--accent); background: var(--soft); }
+summary { cursor: pointer; padding: .75rem 0; }
+.bars { display: flex; flex-wrap: wrap; gap: .375rem; list-style: none; padding: 0; margin: .25rem 0 1rem; }
+.bars li { min-width: 4.5rem; padding: .375rem .625rem; border: 1px solid var(--outline); border-radius: .5rem; background: var(--surface); }
+.bars li > div { min-height: 1.4em; }
+.bars .pickup { border-style: dashed; padding-top: 1.775rem; }
+.bars .chord { font-weight: 700; color: var(--chord); margin-right: .5rem; }
+.code { display: block; width: min(100%, 24rem); height: auto; margin-top: 1rem; border-radius: .5rem; image-rendering: pixelated; }

@@ -1,4 +1,4 @@
-// Writes dist/: the files the app downloads, plus index.json, which tells it what changed.
+// Writes dist/: the files the app downloads, plus index.json, which tells it what changed, and the page that reviews songs.
 // Run the checks first. Calendars cover this year and the next 3 (plan §11.1).
 import { createHash } from "node:crypto";
 import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
@@ -49,7 +49,7 @@ for (const country of Object.keys(countries())) {
 
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist);
-for (const path of ["songs", "patterns", "LICENSES.md", "LICENSE.md", "LICENSE-CC-BY-4.0.txt"]) cpSync(new URL(path, root), new URL(path, dist), { recursive: true });
+for (const path of ["songs", "patterns", "review", "LICENSES.md", "LICENSE.md", "LICENSE-CC-BY-4.0.txt"]) cpSync(new URL(path, root), new URL(path, dist), { recursive: true });
 for (const { path, text } of calendars) {
   mkdirSync(new URL(path.replace(/[^/]+$/, ""), dist), { recursive: true });
   writeFileSync(new URL(path, dist), text);
