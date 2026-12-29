@@ -17,6 +17,7 @@ Every change to `main` is published on GitHub Pages, where the app downloads it.
 | `patterns/{id}.json` | Guitar and piano rhythm patterns |
 | `calendar/` | The countries and the names romcal lacks. The calendars themselves are generated with [romcal](https://github.com/romcal/romcal) |
 | `schema/` | The format of both, as JSON Schema |
+| `review/` | The page that shows the songs of each pull request before they are merged: <https://marlpzg.github.io/canticum-novum-catalog/review/>. It is built in the app's repository, so don't change it here |
 | `tools/`, `test/` | The checks every song must pass, and their tests |
 
 ## Commands

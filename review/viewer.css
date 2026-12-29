@@ -1,0 +1,58 @@
+/* Tokens: design/DESIGN_TOKENS.md */
+@font-face { font-family: Literata; src: url(fonts/literata.ttf); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: Atkinson; src: url(fonts/atkinson_hyperlegible_next.ttf); font-weight: 200 800; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --paper: #F4EBDB; --surface: #F9F2E5; --outline: #D7CAB3; --ink: #1F1B16; --muted: #5E554A; --chord: #8C2F39;
+  --accent: var(--accent-light); --soft: var(--soft-light); --lyrics: 1.375rem;
+  --accent-light: #2F6B45; --soft-light: #DCEBDD; --accent-dark: #8FD1A3;
+}
+[data-color=violet], [data-color=black] { --accent-light: #5B3A7A; --soft-light: #E9DFF2; --accent-dark: #C9A8EA; }
+[data-color=white] { --accent-light: #8A6A1E; --soft-light: #F5EBCF; --accent-dark: #E8C56B; }
+[data-color=red] { --accent-light: #A32630; --soft-light: #F6DADB; --accent-dark: #FF9A9F; }
+[data-color=rose] { --accent-light: #A8476E; --soft-light: #F7DFE8; --accent-dark: #F2A7C4; }
+
+[data-theme=dark] {
+  color-scheme: dark;
+  --paper: #141110; --surface: #1E1A18; --outline: #3A332F; --ink: #F3EDE2; --muted: #A89E90; --chord: #FF9E8F;
+  --accent: var(--accent-dark); --soft: #2A2522;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=light]) {
+    color-scheme: dark;
+    --paper: #141110; --surface: #1E1A18; --outline: #3A332F; --ink: #F3EDE2; --muted: #A89E90; --chord: #FF9E8F;
+    --accent: var(--accent-dark); --soft: #2A2522;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 400 1rem/1.4 Atkinson, sans-serif; }
+#page { max-width: 44rem; margin: 0 auto; padding: 1.25rem; }
+h1, h2 { font-family: Literata, serif; font-weight: 600; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 1.75rem; }
+h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+.date, .note, .times { color: var(--muted); }
+.label { font: 700 .75rem/1.4 Atkinson, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: .25rem; }
+.message { max-width: 28rem; margin: 20vh auto; text-align: center; font-size: 1.125rem; color: var(--muted); }
+
+.tools { position: sticky; top: 0; z-index: 1; background: var(--paper); border-bottom: 1px solid var(--outline); margin: .75rem -1.25rem 0; padding: .5rem 1.25rem; }
+.parts, .buttons { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; padding: .125rem 0; }
+.buttons { flex-wrap: wrap; }
+.parts + .buttons { margin-top: .375rem; }
+.chip { flex: none; min-height: 2.75rem; padding: 0 1rem; border: 1px solid var(--outline); border-radius: 99px; background: var(--surface); color: var(--ink); font: 600 .9375rem Atkinson, sans-serif; cursor: pointer; }
+.chip[aria-pressed=true] { background: var(--soft); color: var(--accent); border-color: transparent; }
+.chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+article { padding: 2rem 0; border-bottom: 1px solid var(--outline); scroll-margin-top: 7rem; }
+section + section { margin-top: 1.25rem; }
+.lyrics { font: 400 var(--lyrics)/1.25 Literata, serif; }
+.lyrics .note { font: 400 1rem/1.4 Atkinson, sans-serif; }
+.line { position: relative; }
+.line > span { position: absolute; white-space: pre; }
+.line > .chord { font: 700 .8em/1.25 Atkinson, sans-serif; color: var(--chord); }
+.line > .spoken { width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.repeat { display: flex; align-items: center; gap: .5rem; }
+.repeated { flex: 1; min-width: 0; border-right: 2px solid var(--outline); padding-right: .5rem; }
+.times { font: 600 1rem Atkinson, sans-serif; }
+main { padding-bottom: 3rem; }
